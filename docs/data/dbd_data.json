@@ -1,12 +1,12 @@
 {
-  "snapshot_date": "2026-11-27T10:22:54+08:00",
+  "snapshot_date": "2026-11-30T10:25:37+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 40299,
+    "current_players": 42274,
     "positive_rate": 77.9,
-    "reviews_total": 956407,
-    "recent_reviews": 1111,
-    "recent_positive_rate": 76.5,
+    "reviews_total": 958290,
+    "recent_reviews": 278,
+    "recent_positive_rate": 75.5,
     "price_label": "¥ 93.75",
     "release_date": "2016 年 6 月 14 日",
     "genres": [
@@ -173,13 +173,13 @@
     ]
   },
   "reviews": {
-    "total_reviews": 956407,
-    "positive": 745256,
-    "negative": 211151,
+    "total_reviews": 958290,
+    "positive": 746927,
+    "negative": 211363,
     "positive_rate": 77.9,
-    "recent_reviews": 1111,
-    "recent_positive_rate": 76.5
+    "recent_reviews": 278,
+    "recent_positive_rate": 75.5
   },
-  "ccu": 40299,
-  "crawled_at": "2026-11-27T10:22:54.647292"
+  "ccu": 42274,
+  "crawled_at": "2026-11-30T10:25:37.245700"
 }
