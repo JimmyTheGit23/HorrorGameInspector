@@ -136,7 +136,7 @@
     "us": {
       "name": "美国",
       "rating": 4.56,
-      "rating_count": 1089,
+      "rating_count": 1093,
       "current_version": "1.34.29",
       "price": "Free",
       "genre": "Games"
@@ -144,15 +144,15 @@
     "jp": {
       "name": "日本",
       "rating": 4.43,
-      "rating_count": 3245,
+      "rating_count": 3259,
       "current_version": "1.34.29",
       "price": "無料",
       "genre": "Games"
     },
     "kr": {
       "name": "韩国",
-      "rating": 3.88,
-      "rating_count": 300,
+      "rating": 3.89,
+      "rating_count": 302,
       "current_version": "1.34.29",
       "price": "무료",
       "genre": "Games"
@@ -215,6 +215,6 @@
       "rating_count": 0
     }
   },
-  "crawled_at": "2026-11-30T09:18:29.749522",
-  "crawled_date": "2026-11-30"
+  "crawled_at": "2026-12-01T09:21:20.709695",
+  "crawled_date": "2026-12-01"
 }
