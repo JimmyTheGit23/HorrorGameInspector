@@ -19,7 +19,7 @@
       "release_date": "2025 年 2 月 26 日",
       "release_date_en": "26 Feb, 2025",
       "metacritic": null,
-      "recommendations": 358536,
+      "recommendations": 358875,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -69,18 +69,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 20014
+      "ccu": 15791
     },
     "reviews": {
-      "total_reviews": 446959,
-      "positive": 429123,
-      "negative": 17836,
+      "total_reviews": 447389,
+      "positive": 429548,
+      "negative": 17841,
       "positive_rate": 96.0,
-      "recent_reviews": 11660,
-      "recent_positive_rate": 96.1
+      "recent_reviews": 11684,
+      "recent_positive_rate": 96.2
     },
-    "ccu": 20014,
-    "crawled_at": "2026-11-30T10:20:46.161828"
+    "ccu": 15791,
+    "crawled_at": "2026-12-01T10:19:49.478983"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -102,7 +102,7 @@
       "release_date": "2023 年 10 月 23 日",
       "release_date_en": "23 Oct, 2023",
       "metacritic": null,
-      "recommendations": 412514,
+      "recommendations": 412538,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -142,18 +142,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 4486
+      "ccu": 3327
     },
     "reviews": {
-      "total_reviews": 512284,
-      "positive": 496541,
-      "negative": 15743,
+      "total_reviews": 512323,
+      "positive": 496576,
+      "negative": 15747,
       "positive_rate": 96.9,
-      "recent_reviews": 949,
-      "recent_positive_rate": 91.1
+      "recent_reviews": 962,
+      "recent_positive_rate": 91.5
     },
-    "ccu": 4486,
-    "crawled_at": "2026-11-30T10:21:08.727046"
+    "ccu": 3327,
+    "crawled_at": "2026-12-01T10:20:25.769604"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -175,7 +175,7 @@
       "release_date": "2020 年 9 月 18 日",
       "release_date_en": "18 Sep, 2020",
       "metacritic": null,
-      "recommendations": 689011,
+      "recommendations": 689110,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -241,18 +241,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 10451
+      "ccu": 8400
     },
     "reviews": {
-      "total_reviews": 846096,
-      "positive": 798165,
-      "negative": 47931,
+      "total_reviews": 846214,
+      "positive": 798276,
+      "negative": 47938,
       "positive_rate": 94.3,
-      "recent_reviews": 3336,
-      "recent_positive_rate": 92.4
+      "recent_reviews": 3358,
+      "recent_positive_rate": 92.6
     },
-    "ccu": 10451,
-    "crawled_at": "2026-11-30T10:21:30.924851"
+    "ccu": 8400,
+    "crawled_at": "2026-12-01T10:21:02.844396"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -278,7 +278,7 @@
       "release_date": "2024 年 4 月 1 日",
       "release_date_en": "1 Apr, 2024",
       "metacritic": null,
-      "recommendations": 73627,
+      "recommendations": 73651,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -318,18 +318,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 857
+      "ccu": 683
     },
     "reviews": {
-      "total_reviews": 164866,
-      "positive": 154511,
-      "negative": 10355,
+      "total_reviews": 164895,
+      "positive": 154538,
+      "negative": 10357,
       "positive_rate": 93.7,
-      "recent_reviews": 596,
-      "recent_positive_rate": 86.9
+      "recent_reviews": 598,
+      "recent_positive_rate": 87.3
     },
-    "ccu": 857,
-    "crawled_at": "2026-11-30T10:21:53.376777"
+    "ccu": 683,
+    "crawled_at": "2026-12-01T10:21:38.965493"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -398,7 +398,7 @@
       "recent_positive_rate": null
     },
     "ccu": 0,
-    "crawled_at": "2026-11-30T10:22:21.625449"
+    "crawled_at": "2026-12-01T10:22:04.751263"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -420,7 +420,7 @@
       "release_date": "2021 年 8 月 11 日",
       "release_date_en": "11 Aug, 2021",
       "metacritic": null,
-      "recommendations": 198163,
+      "recommendations": 198173,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -460,17 +460,17 @@
       ]
     },
     "steamspy": {
-      "ccu": 8075
+      "ccu": 8673
     },
     "reviews": {
-      "total_reviews": 344841,
-      "positive": 238664,
-      "negative": 106177,
+      "total_reviews": 344878,
+      "positive": 238694,
+      "negative": 106184,
       "positive_rate": 69.2,
-      "recent_reviews": 1077,
-      "recent_positive_rate": 73.2
+      "recent_reviews": 1110,
+      "recent_positive_rate": 73.8
     },
-    "ccu": 8075,
-    "crawled_at": "2026-11-30T10:22:43.684836"
+    "ccu": 8673,
+    "crawled_at": "2026-12-01T10:22:25.998214"
   }
 }

@@ -1,42 +1,37 @@
 import os
+import re
 
-base = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+INLINE_COMMENT = "// ========== 内联数据（用于 file:// 协议本地查看）=========="
+DATA_LOAD_MARKER = "// ========== 数据加载 =========="
+INLINE_BLOCK_PATTERN = re.compile(
+    r"<script>\s*// ========== 内联数据（用于 file:// 协议本地查看）==========.*?const INLINE_HISTORY_DATA = .*?;\s*</script>",
+    re.S,
+)
 
-# Read JSON files
-with open(os.path.join(base, 'data', 'steam_data.json'), 'r', encoding='utf-8') as f:
-    steam_json = f.read().strip()
-with open(os.path.join(base, 'data', 'chaoziran_data.json'), 'r', encoding='utf-8') as f:
-    czr_json = f.read().strip()
-with open(os.path.join(base, 'data', 'history.json'), 'r', encoding='utf-8') as f:
-    hist_json = f.read().strip()
 
-# Read HTML
-html_path = os.path.join(base, 'index.html')
-with open(html_path, 'r', encoding='utf-8') as f:
-    html = f.read()
+def _read_json_text(filename):
+    path = os.path.join(BASE_DIR, "data", filename)
+    with open(path, "r", encoding="utf-8") as f:
+        return f.read().strip()
 
-if 'INLINE_STEAM_DATA' in html:
-    print('Already inlined, skipping')
-    exit(0)
 
-# Build inline data block (insert before data loading section)
-marker = '// ========== 数据加载 =========='
-if marker not in html:
-    print('Marker not found')
-    exit(1)
+def _build_inline_block():
+    steam_json = _read_json_text("steam_data.json")
+    czr_json = _read_json_text("chaoziran_data.json")
+    hist_json = _read_json_text("history.json")
+    return (
+        "<script>\n"
+        f"        {INLINE_COMMENT}\n"
+        f"        const INLINE_STEAM_DATA = {steam_json};\n"
+        f"        const INLINE_CHAOZIRAN_DATA = {czr_json};\n"
+        f"        const INLINE_HISTORY_DATA = {hist_json};\n"
+        "    </script>"
+    )
 
-inline_block = f'''<script>
-        // ========== 内联数据（用于 file:// 协议本地查看）==========
-        const INLINE_STEAM_DATA = {steam_json};
-        const INLINE_CHAOZIRAN_DATA = {czr_json};
-        const INLINE_HISTORY_DATA = {hist_json};
-    </script>
-    <script>'''
 
-html = html.replace(marker, inline_block + '\n        ' + marker)
-
-# Update loadData to fallback to inline data on file:// protocol
-old_load = '''async function loadData(bustCache = false) {
+def _ensure_load_data_fallback(html):
+    old_load = '''async function loadData(bustCache = false) {
             const suffix = bustCache ? `?t=${Date.now()}` : '';
             try {
                 const steamResp = await fetch('./data/steam_data.json' + suffix);
@@ -62,7 +57,7 @@ old_load = '''async function loadData(bustCache = false) {
             renderAll();
         }'''
 
-new_load = '''async function loadData(bustCache = false) {
+    new_load = '''async function loadData(bustCache = false) {
             const suffix = bustCache ? `?t=${Date.now()}` : '';
             const isFileProtocol = window.location.protocol === 'file:';
 
@@ -93,13 +88,33 @@ new_load = '''async function loadData(bustCache = false) {
             renderAll();
         }'''
 
-if old_load not in html:
-    print('loadData pattern not found')
-    exit(1)
+    if old_load in html:
+        return html.replace(old_load, new_load, 1)
+    return html
 
-html = html.replace(old_load, new_load)
 
-with open(html_path, 'w', encoding='utf-8') as f:
-    f.write(html)
+def update_inline_data(html_path=None):
+    html_path = html_path or os.path.join(BASE_DIR, "index.html")
+    with open(html_path, "r", encoding="utf-8") as f:
+        html = f.read()
 
-print('Done: inlined JSON data and updated loadData()')
+    updated = _ensure_load_data_fallback(html)
+    inline_block = _build_inline_block()
+
+    if INLINE_BLOCK_PATTERN.search(updated):
+        updated = INLINE_BLOCK_PATTERN.sub(inline_block, updated, count=1)
+    else:
+        if DATA_LOAD_MARKER not in updated:
+            raise RuntimeError("Marker not found")
+        updated = updated.replace(DATA_LOAD_MARKER, inline_block + "\n    <script>\n        " + DATA_LOAD_MARKER, 1)
+
+    changed = updated != html
+    if changed:
+        with open(html_path, "w", encoding="utf-8") as f:
+            f.write(updated)
+    return changed
+
+
+if __name__ == "__main__":
+    changed = update_inline_data()
+    print("Updated inline data" if changed else "Inline data already up to date")
