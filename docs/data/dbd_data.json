@@ -1,19 +1,55 @@
 {
-  "snapshot_date": "2026-12-01T10:25:08+08:00",
+  "snapshot_date": "2026-12-07T10:26:47+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 39839,
+    "current_players": 40396,
     "positive_rate": 77.9,
-    "reviews_total": 958615,
+    "reviews_total": 959643,
     "recent_reviews": null,
     "recent_positive_rate": null,
-    "price_label": "¥ 93.75",
+    "price_label": "¥ 37.50",
     "release_date": "2016 年 6 月 14 日",
     "genres": [
       "动作"
-    ]
+    ],
+    "peak_24h": 61787,
+    "avg_30d": 42297,
+    "all_time_peak": 168845
   },
   "operations": [
+    {
+      "date": "2026-12-03",
+      "timestamp": 1796287295,
+      "title": "Dead by Daylight переделала образ 2B из NieR: Automata после критики игроков - обновлённый костюм стал ближе к оригиналу",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567572082",
+      "author": "",
+      "feed_label": "PlayGround.ru - официальная группа",
+      "feed_type": "媒体",
+      "is_patch": false,
+      "contents": "Behaviour Interactive выпустила патч 10.3.1 для Dead by Daylight, в котором не только исправила ряд ошибок и добавила новые возможности, но и переработала легендарный костюм 2B для Фэн Мин. Разработчи"
+    },
+    {
+      "date": "2026-12-02",
+      "timestamp": 1796141010,
+      "title": "10.3.1 | Bugfix Patch",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
+      "author": "Goblin_BHVR",
+      "feed_label": "Community Announcements",
+      "feed_type": "官方",
+      "is_patch": false,
+      "contents": "ContentNew Survivor Perks:Best Gift Ever:At the start of the trial, you earn 4/5/6 Tokens.The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on"
+    },
+    {
+      "date": "2026-12-01",
+      "timestamp": 1796115600,
+      "title": "Steam Global Top Sellers for week of 24 Nov — 1 December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1850460853003699",
+      "author": "SteamDB",
+      "feed_label": "SteamDB",
+      "feed_type": "媒体",
+      "is_patch": false,
+      "contents": "<a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/1091500/charts/?utm_source=Steam&utm_medium=Steam&u"
+    },
     {
       "date": "2026-11-26",
       "timestamp": 1795684145,
@@ -68,28 +104,30 @@
       "feed_type": "媒体",
       "is_patch": false,
       "contents": "Студия Behaviour Interactive представила новый трейлер Dead by Daylight, посвящённый предстоящему кроссоверу с хоррор-франшизой «Ужасающий» (Terrifier). Тематический контент появится в асимметричном м"
+    }
+  ],
+  "patches": [
+    {
+      "date": "2026-12-02",
+      "timestamp": 1796141010,
+      "title": "10.3.1 | Bugfix Patch",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
+      "author": "Goblin_BHVR",
+      "feed_label": "Community Announcements",
+      "feed_type": "官方",
+      "is_patch": true,
+      "contents": "Content New Survivor Perks: [*] Best Gift Ever : [*] At the start of the trial, you earn 4/5/6 Tokens . [/*][*] The first time you drop an Item of each type, spend 1 Token , then the dropped item is consumed. Then, based on the item type: [*] Flashlight - Whenever you pallet-stun the Killer, they ar"
     },
     {
-      "date": "2026-11-21",
-      "timestamp": 1795204863,
-      "title": "Black Friday Arrives in The Fog",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433575",
+      "date": "2026-11-25",
+      "timestamp": 1795539699,
+      "title": "10.3.0 | Terrifier Patch Notes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447019",
       "author": "rblanchard_bhvr",
       "feed_label": "Community Announcements",
       "feed_type": "官方",
-      "is_patch": false,
-      "contents": "No need to bleed your wallet dry. Black Friday arrives in The Fog from November 13th, 12PM EST to December 1st, 12PM EST. Save up to 50% on select items while supplies last.Check out the sale here!"
-    },
-    {
-      "date": "2026-11-21",
-      "timestamp": 1795195371,
-      "title": "Dead by Daylight confirms Terrifier changes after its new Killer's PTB debut",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849827110433416",
-      "author": "editor@pcgamesn.com",
-      "feed_label": "PCGamesN",
-      "feed_type": "媒体",
-      "is_patch": false,
-      "contents": "Behaviour Interactive confirms The Terrifier changes in Dead by Daylight update 10.3.0, responding to the PTB for new Killer Art the Clown. Read the full story on PCGamesN: <a href=\"https://www.pcgame"
+      "is_patch": true,
+      "contents": "Content New Killer: The Terrifier POWER: BAG OF TOYS Hold the Ability Button to open the Bag of Toys and choose from 2 Toys . New Toys are randomly available each time the bag is opened. Closing the bag triggers a 10s cooldown. SPECIAL ITEMS: TOYS Each Toy is single-use. Acid Bottle Hold Power Butto"
     },
     {
       "date": "2026-11-20",
@@ -99,11 +137,9 @@
       "author": "Donnary21st",
       "feed_label": "Community Announcements",
       "feed_type": "官方",
-      "is_patch": false,
-      "contents": "Coming away from the 10.3.0 PTB, we saw how much of a blast you had testing out (and coming face-to-face with) The Terrifier's Bag of Toys! With the release of 10.3.0 right around the corner, we wante"
-    }
-  ],
-  "patches": [
+      "is_patch": true,
+      "contents": "Coming away from the 10.3.0 PTB, we saw how much of a blast you had testing out (and coming face-to-face with) The Terrifier's Bag of Toys! With the release of 10.3.0 right around the corner, we wanted to give you a sneak peek at the Killer Power and addon changes you can expect to see. The Terrifie"
+    },
     {
       "date": "2026-11-10",
       "timestamp": 1794251336,
@@ -113,7 +149,7 @@
       "feed_label": "Community Announcements",
       "feed_type": "官方",
       "is_patch": true,
-      "contents": "Towards the end of October, we released a small balance patch using our new Backend Tunables system, adjusting The Executioner and The Good Guy. After working through your feedback and watching both o"
+      "contents": "Towards the end of October, we released a small balance patch using our new Backend Tunables system, adjusting The Executioner and The Good Guy. After working through your feedback and watching both of them in action, we’d like to further refine those changes. First, let’s get a quick recap of what "
     }
   ],
   "trends": [
@@ -144,8 +180,38 @@
     },
     {
       "month": "2026-06",
-      "avg_players": 53145,
-      "peak_players": 104001
+      "avg_players": 71077,
+      "peak_players": 168845
+    },
+    {
+      "month": "2026-07",
+      "avg_players": 70813,
+      "peak_players": 121937
+    },
+    {
+      "month": "2026-08",
+      "avg_players": 57800,
+      "peak_players": 99887
+    },
+    {
+      "month": "2026-09",
+      "avg_players": 47610,
+      "peak_players": 75951
+    },
+    {
+      "month": "2026-10",
+      "avg_players": 47884,
+      "peak_players": 79512
+    },
+    {
+      "month": "2026-11",
+      "avg_players": 43201,
+      "peak_players": 75979
+    },
+    {
+      "month": "2026-12",
+      "avg_players": 42297,
+      "peak_players": 74319
     }
   ],
   "store": {
@@ -153,15 +219,15 @@
     "name_en": "Dead by Daylight",
     "short_description": "10年恐惧相伴。10年的惊吓与刺激体验。10年的残暴献祭与惊险逃脱。 永久困于邪恶的幻境之中，即使死亡也无法逃脱，这是一场需要勇气和智慧的较量，四名意志坚定的逃生者在残忍对局中面对嗜血杀手。选择一方，进入多人非对称竞技游戏世界，获得最佳恐怖游戏体验。",
     "short_description_en": "10 years of horror. 10 years of jump scares and close calls. 10 years of brutal sacrifices and thrilling escapes. Trapped forever in a realm of eldritch evil where even death is not an escape, four determined Survivors face a bloodthirsty Killer in a vicious game of nerve and wits.",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/c5cf48bd5676caa7e505ef7e552598d2a01effcd/header_alt_assets_11.jpg?t=1795543658",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/c5cf48bd5676caa7e505ef7e552598d2a01effcd/header_alt_assets_11.jpg?t=1796321605",
     "developers": [
       "Behaviour Interactive Inc."
     ],
     "publishers": [
       "Behaviour Interactive Inc."
     ],
-    "price": "¥ 93.75",
-    "price_en": "$19.99",
+    "price": "¥ 37.50",
+    "price_en": "$7.99",
     "release_date": "2016 年 6 月 14 日",
     "platforms": {
       "windows": true,
@@ -173,13 +239,13 @@
     ]
   },
   "reviews": {
-    "total_reviews": 958615,
-    "positive": 747199,
-    "negative": 211416,
+    "total_reviews": 959643,
+    "positive": 747956,
+    "negative": 211687,
     "positive_rate": 77.9,
     "recent_reviews": null,
     "recent_positive_rate": null
   },
-  "ccu": 39839,
-  "crawled_at": "2026-12-01T10:25:08.000063"
+  "ccu": 40396,
+  "crawled_at": "2026-12-07T10:23:04.400215"
 }

@@ -102,7 +102,7 @@ def update_inline_data(html_path=None):
     inline_block = _build_inline_block()
 
     if INLINE_BLOCK_PATTERN.search(updated):
-        updated = INLINE_BLOCK_PATTERN.sub(inline_block, updated, count=1)
+        updated = INLINE_BLOCK_PATTERN.sub(lambda _: inline_block, updated, count=1)
     else:
         if DATA_LOAD_MARKER not in updated:
             raise RuntimeError("Marker not found")

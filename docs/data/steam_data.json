@@ -19,7 +19,7 @@
       "release_date": "2025 年 2 月 26 日",
       "release_date_en": "26 Feb, 2025",
       "metacritic": null,
-      "recommendations": 358875,
+      "recommendations": 359489,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -69,18 +69,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 15791
+      "ccu": 18535
     },
     "reviews": {
-      "total_reviews": 447389,
-      "positive": 429548,
-      "negative": 17841,
+      "total_reviews": 448173,
+      "positive": 430267,
+      "negative": 17906,
       "positive_rate": 96.0,
-      "recent_reviews": 11684,
-      "recent_positive_rate": 96.2
+      "recent_reviews": 10684,
+      "recent_positive_rate": 96.5
     },
-    "ccu": 15791,
-    "crawled_at": "2026-12-01T10:19:49.478983"
+    "ccu": 18535,
+    "crawled_at": "2026-12-07T10:18:04.858855"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -102,7 +102,7 @@
       "release_date": "2023 年 10 月 23 日",
       "release_date_en": "23 Oct, 2023",
       "metacritic": null,
-      "recommendations": 412538,
+      "recommendations": 412585,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -142,18 +142,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 3327
+      "ccu": 4540
     },
     "reviews": {
-      "total_reviews": 512323,
-      "positive": 496576,
-      "negative": 15747,
+      "total_reviews": 512388,
+      "positive": 496638,
+      "negative": 15750,
       "positive_rate": 96.9,
-      "recent_reviews": 962,
-      "recent_positive_rate": 91.5
+      "recent_reviews": 946,
+      "recent_positive_rate": 92.1
     },
-    "ccu": 3327,
-    "crawled_at": "2026-12-01T10:20:25.769604"
+    "ccu": 4540,
+    "crawled_at": "2026-12-07T10:18:26.610143"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -170,12 +170,12 @@
       "publishers": [
         "Kinetic Games"
       ],
-      "price": "¥ 68.00",
-      "price_en": "¥ 68.00",
+      "price": "¥ 47.60",
+      "price_en": "¥ 47.60",
       "release_date": "2020 年 9 月 18 日",
       "release_date_en": "18 Sep, 2020",
       "metacritic": null,
-      "recommendations": 689110,
+      "recommendations": 689333,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -241,18 +241,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 8400
+      "ccu": 10223
     },
     "reviews": {
-      "total_reviews": 846214,
-      "positive": 798276,
-      "negative": 47938,
+      "total_reviews": 846483,
+      "positive": 798502,
+      "negative": 47981,
       "positive_rate": 94.3,
-      "recent_reviews": 3358,
-      "recent_positive_rate": 92.6
+      "recent_reviews": 3265,
+      "recent_positive_rate": 92.8
     },
-    "ccu": 8400,
-    "crawled_at": "2026-12-01T10:21:02.844396"
+    "ccu": 10223,
+    "crawled_at": "2026-12-07T10:18:48.309351"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -273,12 +273,12 @@
       "publishers": [
         "Evil Landfall?"
       ],
-      "price": "¥ 20.46",
-      "price_en": "¥ 20.46",
+      "price": "¥ 33.00",
+      "price_en": "¥ 33.00",
       "release_date": "2024 年 4 月 1 日",
       "release_date_en": "1 Apr, 2024",
       "metacritic": null,
-      "recommendations": 73651,
+      "recommendations": 73760,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -318,18 +318,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 683
+      "ccu": 681
     },
     "reviews": {
-      "total_reviews": 164895,
-      "positive": 154538,
-      "negative": 10357,
+      "total_reviews": 165016,
+      "positive": 154622,
+      "negative": 10394,
       "positive_rate": 93.7,
-      "recent_reviews": 598,
-      "recent_positive_rate": 87.3
+      "recent_reviews": 628,
+      "recent_positive_rate": 85.4
     },
-    "ccu": 683,
-    "crawled_at": "2026-12-01T10:21:38.965493"
+    "ccu": 681,
+    "crawled_at": "2026-12-07T10:19:10.817507"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -398,7 +398,7 @@
       "recent_positive_rate": null
     },
     "ccu": 0,
-    "crawled_at": "2026-12-01T10:22:04.751263"
+    "crawled_at": "2026-12-07T10:19:39.988776"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -408,7 +408,7 @@
       "type": "game",
       "short_description": "风靡全球的中式竞技大作！来这里舞利刃、端火枪，享受远近结合的华丽战斗！驾驭风沙、机甲，化身野兽、大佛，体验风格迥异的英雄能力！",
       "short_description_en": "Dive into the legends of the Far East in NARAKA: BLADEPOINT; team up with friends in fast-paced melee fights for a Battle Royale experience unlike any other. Find your playstyle with a varied cast of heroes with unique skills. More than 40 million players have already joined the fray, play free now!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/2ebf769e1f5b8d210500c1b9675ca2be06673c54/header_schinese.jpg?t=1793846487",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/2ebf769e1f5b8d210500c1b9675ca2be06673c54/header_schinese.jpg?t=1796268728",
       "developers": [
         "24 Entertainment"
       ],
@@ -420,7 +420,7 @@
       "release_date": "2021 年 8 月 11 日",
       "release_date_en": "11 Aug, 2021",
       "metacritic": null,
-      "recommendations": 198173,
+      "recommendations": 198183,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -460,17 +460,17 @@
       ]
     },
     "steamspy": {
-      "ccu": 8673
+      "ccu": 8019
     },
     "reviews": {
-      "total_reviews": 344878,
-      "positive": 238694,
-      "negative": 106184,
+      "total_reviews": 344977,
+      "positive": 238737,
+      "negative": 106240,
       "positive_rate": 69.2,
-      "recent_reviews": 1110,
-      "recent_positive_rate": 73.8
+      "recent_reviews": 1104,
+      "recent_positive_rate": 73.0
     },
-    "ccu": 8673,
-    "crawled_at": "2026-12-01T10:22:25.998214"
+    "ccu": 8019,
+    "crawled_at": "2026-12-07T10:20:09.411671"
   }
 }

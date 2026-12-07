@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-01T10:25:09.423981"
+    "crawled_at": "2026-12-07T10:23:06.282904"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,11 +501,33 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-01T10:25:12.575311"
+    "crawled_at": "2026-12-07T10:23:08.486613"
   },
   "Phasmophobia": {
     "appid": 739630,
     "all": [
+      {
+        "date": "2026-12-02",
+        "datetime": "2026-12-02T02:46:36",
+        "title": "Phasmophobia получит декабрьское обновление с переработкой 42 Edgefield Road и событием Winter's Jest",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004777",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "Kinetic Games анонсировала последнее обновление Phasmophobia в этом году. Патч выйдет 8 декабря 2026 года и принесёт переработку карты 42 Edgefield Road, обновление внешнего вида персонажей и празднич"
+      },
+      {
+        "date": "2026-12-01",
+        "datetime": "2026-12-01T23:03:18",
+        "title": "Announcing - Phasmophobia's December Update",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003813",
+        "author": "Tom Dent",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Welcome back, Ghost Hunters.It feels like just last week that we released the Resonance update for Phasmophobia, but we’re already back with news on the next update. Our final update of the year will "
+      },
       {
         "date": "2026-11-27",
         "datetime": "2026-11-27T03:02:22",
@@ -593,28 +615,6 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Welcome back, Ghost Hunters.We want to start this Development Preview, which contains a lot of exciting news for the rest of the year, with a heartfelt thank you to those that have continued to suppor"
-      },
-      {
-        "date": "2026-10-16",
-        "datetime": "2026-10-16T21:00:52",
-        "title": "Ghost Hunts For Hearts Returns",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706681382",
-        "author": "Tom Dent",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Welcome back, Ghost Hunters. Today we’re excited to announce the return of Ghost Hunts for Hearts in collaboration with our good friends at American Heart Association Liive.Last year, the Phasmophobia"
-      },
-      {
-        "date": "2026-10-14",
-        "datetime": "2026-10-14T21:22:59",
-        "title": "Crimson Eye - Double XP & Rewards",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706674273",
-        "author": "Tom Dent",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Journals at the ready, Ghost Hunters. Double XP & Rewards in #Phasmophobia will be active for a week beginning 15th October. The Crimson Eye continues to provide for all."
       }
     ],
     "patches": [
@@ -632,6 +632,28 @@
     ],
     "announcements": [
       {
+        "date": "2026-12-02",
+        "datetime": "2026-12-02T02:46:36",
+        "title": "Phasmophobia получит декабрьское обновление с переработкой 42 Edgefield Road и событием Winter's Jest",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004777",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "Kinetic Games анонсировала последнее обновление Phasmophobia в этом году. Патч выйдет 8 декабря 2026 года и принесёт переработку карты 42 Edgefield Road, обновление внешнего вида персонажей и празднич"
+      },
+      {
+        "date": "2026-12-01",
+        "datetime": "2026-12-01T23:03:18",
+        "title": "Announcing - Phasmophobia's December Update",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003813",
+        "author": "Tom Dent",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Welcome back, Ghost Hunters.It feels like just last week that we released the Resonance update for Phasmophobia, but we’re already back with news on the next update. Our final update of the year will "
+      },
+      {
         "date": "2026-11-24",
         "datetime": "2026-11-24T19:45:35",
         "title": "Phasmophobia v0.20.0.0 - Resonance Patch Notes",
@@ -707,40 +729,18 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Welcome back, Ghost Hunters.We want to start this Development Preview, which contains a lot of exciting news for the rest of the year, with a heartfelt thank you to those that have continued to suppor"
-      },
-      {
-        "date": "2026-10-16",
-        "datetime": "2026-10-16T21:00:52",
-        "title": "Ghost Hunts For Hearts Returns",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706681382",
-        "author": "Tom Dent",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Welcome back, Ghost Hunters. Today we’re excited to announce the return of Ghost Hunts for Hearts in collaboration with our good friends at American Heart Association Liive.Last year, the Phasmophobia"
-      },
-      {
-        "date": "2026-10-14",
-        "datetime": "2026-10-14T21:22:59",
-        "title": "Crimson Eye - Double XP & Rewards",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706674273",
-        "author": "Tom Dent",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Journals at the ready, Ghost Hunters. Double XP & Rewards in #Phasmophobia will be active for a week beginning 15th October. The Crimson Eye continues to provide for all."
       }
     ],
     "latest": {
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T03:02:22",
-      "title": "Phasmophobia v0.20.0.0 - Compatibility Fix",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986875",
-      "author": "Kinetic Games",
-      "feed_label": "Community Announcements",
-      "is_patch": true,
-      "is_official": true,
-      "contents": "Ghost Hunters, we have deployed a fix for Steam that addresses an issue that caused a black screen for users with Eye Adaptation enabled. This was related to a compatibility issue with graphics cards "
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T02:46:36",
+      "title": "Phasmophobia получит декабрьское обновление с переработкой 42 Edgefield Road и событием Winter's Jest",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004777",
+      "author": "",
+      "feed_label": "PlayGround.ru - официальная группа",
+      "is_patch": false,
+      "is_official": false,
+      "contents": "Kinetic Games анонсировала последнее обновление Phasmophobia в этом году. Патч выйдет 8 декабря 2026 года и принесёт переработку карты 42 Edgefield Road, обновление внешнего вида персонажей и празднич"
     },
     "latest_patch": {
       "date": "2026-11-27",
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Ghost Hunters, we have deployed a fix for Steam that addresses an issue that caused a black screen for users with Eye Adaptation enabled. This was related to a compatibility issue with graphics cards "
     },
-    "crawled_at": "2026-12-01T10:25:15.155635"
+    "crawled_at": "2026-12-07T10:23:11.200755"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-01T10:25:17.627405"
+    "crawled_at": "2026-12-07T10:23:14.243275"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,12 +1256,34 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-01T10:25:20.100108"
+    "crawled_at": "2026-12-07T10:23:16.242140"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
     "all": [
       {
+        "date": "2026-12-02",
+        "datetime": "2026-12-02T23:26:35",
+        "title": "NARAKA： BLADEPOINT Update – December 3rd, 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568970",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,The servers of NARAKA： BLADEPOINT will be suspended for maintenance from Dec 2nd, 2026 23：00 (UTC) to Dec 3rd, 2026 04：00 (UTC). We suggest you log out in advance and enter the game again"
+      },
+      {
+        "date": "2026-12-01",
+        "datetime": "2026-12-01T18:48:54",
+        "title": "NARAKA: BLADEPOINT Banned Players List Decmber 1st",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002899",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      },
+      {
         "date": "2026-11-24",
         "datetime": "2026-11-24T20:54:12",
         "title": "NARAKA: BLADEPOINT Banned Players List November 24th",
@@ -1348,33 +1370,33 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-10-27",
-        "datetime": "2026-10-27T23:47:53",
-        "title": "NARAKA: BLADEPOINT Banned Players List Oct 27th",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114049406",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-10-21",
-        "datetime": "2026-10-21T22:39:50",
-        "title": "NARAKA：BLADEPOINT Update –October 22nd, 2026",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114029068",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,The servers of NARAKA：BLADEPOINT will be suspended for maintenance from October 21st, 2026 at 23:00 (UTC) to October 22nd, 2026 at 04:00 (UTC). We suggest you log out in advance and enter"
       }
     ],
     "patches": [],
     "announcements": [
       {
+        "date": "2026-12-02",
+        "datetime": "2026-12-02T23:26:35",
+        "title": "NARAKA： BLADEPOINT Update – December 3rd, 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568970",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,The servers of NARAKA： BLADEPOINT will be suspended for maintenance from Dec 2nd, 2026 23：00 (UTC) to Dec 3rd, 2026 04：00 (UTC). We suggest you log out in advance and enter the game again"
+      },
+      {
+        "date": "2026-12-01",
+        "datetime": "2026-12-01T18:48:54",
+        "title": "NARAKA: BLADEPOINT Banned Players List Decmber 1st",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002899",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      },
+      {
         "date": "2026-11-24",
         "datetime": "2026-11-24T20:54:12",
         "title": "NARAKA: BLADEPOINT Banned Players List November 24th",
@@ -1461,48 +1483,59 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-10-27",
-        "datetime": "2026-10-27T23:47:53",
-        "title": "NARAKA: BLADEPOINT Banned Players List Oct 27th",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114049406",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-10-21",
-        "datetime": "2026-10-21T22:39:50",
-        "title": "NARAKA：BLADEPOINT Update –October 22nd, 2026",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114029068",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,The servers of NARAKA：BLADEPOINT will be suspended for maintenance from October 21st, 2026 at 23:00 (UTC) to October 22nd, 2026 at 04:00 (UTC). We suggest you log out in advance and enter"
       }
     ],
     "latest": {
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T20:54:12",
-      "title": "NARAKA: BLADEPOINT Banned Players List November 24th",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446054",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T23:26:35",
+      "title": "NARAKA： BLADEPOINT Update – December 3rd, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568970",
       "author": "Yeeeeee",
       "feed_label": "Community Announcements",
       "is_patch": false,
       "is_official": true,
-      "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      "contents": "Dear players,The servers of NARAKA： BLADEPOINT will be suspended for maintenance from Dec 2nd, 2026 23：00 (UTC) to Dec 3rd, 2026 04：00 (UTC). We suggest you log out in advance and enter the game again"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-01T10:25:22.488915"
+    "crawled_at": "2026-12-07T10:23:19.413297"
   },
   "Dead by Daylight": {
     "appid": 381210,
     "all": [
       {
+        "date": "2026-12-03",
+        "datetime": "2026-12-03T16:41:35",
+        "title": "Dead by Daylight переделала образ 2B из NieR: Automata после критики игроков - обновлённый костюм стал ближе к оригиналу",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567572082",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "Behaviour Interactive выпустила патч 10.3.1 для Dead by Daylight, в котором не только исправила ряд ошибок и добавила новые возможности, но и переработала легендарный костюм 2B для Фэн Мин. Разработчи"
+      },
+      {
+        "date": "2026-12-02",
+        "datetime": "2026-12-02T00:03:30",
+        "title": "10.3.1 | Bugfix Patch",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
+        "author": "Goblin_BHVR",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "ContentNew Survivor Perks:Best Gift Ever:At the start of the trial, you earn 4/5/6 Tokens.The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on"
+      },
+      {
+        "date": "2026-12-01",
+        "datetime": "2026-12-01T17:00:00",
+        "title": "Steam Global Top Sellers for week of 24 Nov — 1 December 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1850460853003699",
+        "author": "SteamDB",
+        "feed_label": "SteamDB",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "<a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/1091500/charts/?utm_source=Steam&utm_medium=Steam&u"
+      },
+      {
         "date": "2026-11-26",
         "datetime": "2026-11-26T17:09:05",
         "title": "Фанаты Dead by Daylight раскритиковали редизайн Фэн Мин из-за того, что героиню сделали слишком красивой",
@@ -1578,44 +1611,44 @@
         "is_patch": false,
         "is_official": false,
         "contents": "Behaviour Interactive confirms The Terrifier changes in Dead by Daylight update 10.3.0, responding to the PTB for new Killer Art the Clown. Read the full story on PCGamesN: <a href=\"https://www.pcgame"
-      },
-      {
-        "date": "2026-11-20",
-        "datetime": "2026-11-20T23:00:35",
-        "title": "PTB-to-Live Update | The Terrifier",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110432541",
-        "author": "Donnary21st",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Coming away from the 10.3.0 PTB, we saw how much of a blast you had testing out (and coming face-to-face with) The Terrifier's Bag of Toys! With the release of 10.3.0 right around the corner, we wante"
-      },
-      {
-        "date": "2026-11-20",
-        "datetime": "2026-11-20T12:30:00",
-        "title": "Динамическая погода, лицевая анимация и моды: авторы Dead by Daylight поделились планами на 2027 год",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110430854",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Студия Behaviour Interactive представила детали крупного обновления для Dead by Daylight, которое выйдет в 2027 году и кардинально преобразит асимметричный хоррор. После первого анонса на трансляции в"
-      },
-      {
-        "date": "2026-11-19",
-        "datetime": "2026-11-19T07:55:11",
-        "title": "Dead by Daylight намекнула на возможную коллаборацию с Годзиллой в новом тизере",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110426461",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Разработчики Dead by Daylight опубликовали короткий тизер под названием «Опасность от незнакомцев». В ролике Дуайт сталкивается с чем-то пугающим, а в самом конце звучит рев, который фанаты мгновенно "
       }
     ],
     "patches": [],
     "announcements": [
       {
+        "date": "2026-12-03",
+        "datetime": "2026-12-03T16:41:35",
+        "title": "Dead by Daylight переделала образ 2B из NieR: Automata после критики игроков - обновлённый костюм стал ближе к оригиналу",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567572082",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "Behaviour Interactive выпустила патч 10.3.1 для Dead by Daylight, в котором не только исправила ряд ошибок и добавила новые возможности, но и переработала легендарный костюм 2B для Фэн Мин. Разработчи"
+      },
+      {
+        "date": "2026-12-02",
+        "datetime": "2026-12-02T00:03:30",
+        "title": "10.3.1 | Bugfix Patch",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
+        "author": "Goblin_BHVR",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "ContentNew Survivor Perks:Best Gift Ever:At the start of the trial, you earn 4/5/6 Tokens.The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on"
+      },
+      {
+        "date": "2026-12-01",
+        "datetime": "2026-12-01T17:00:00",
+        "title": "Steam Global Top Sellers for week of 24 Nov — 1 December 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1850460853003699",
+        "author": "SteamDB",
+        "feed_label": "SteamDB",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "<a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/1091500/charts/?utm_source=Steam&utm_medium=Steam&u"
+      },
+      {
         "date": "2026-11-26",
         "datetime": "2026-11-26T17:09:05",
         "title": "Фанаты Dead by Daylight раскритиковали редизайн Фэн Мин из-за того, что героиню сделали слишком красивой",
@@ -1691,53 +1724,20 @@
         "is_patch": false,
         "is_official": false,
         "contents": "Behaviour Interactive confirms The Terrifier changes in Dead by Daylight update 10.3.0, responding to the PTB for new Killer Art the Clown. Read the full story on PCGamesN: <a href=\"https://www.pcgame"
-      },
-      {
-        "date": "2026-11-20",
-        "datetime": "2026-11-20T23:00:35",
-        "title": "PTB-to-Live Update | The Terrifier",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110432541",
-        "author": "Donnary21st",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Coming away from the 10.3.0 PTB, we saw how much of a blast you had testing out (and coming face-to-face with) The Terrifier's Bag of Toys! With the release of 10.3.0 right around the corner, we wante"
-      },
-      {
-        "date": "2026-11-20",
-        "datetime": "2026-11-20T12:30:00",
-        "title": "Динамическая погода, лицевая анимация и моды: авторы Dead by Daylight поделились планами на 2027 год",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110430854",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Студия Behaviour Interactive представила детали крупного обновления для Dead by Daylight, которое выйдет в 2027 году и кардинально преобразит асимметричный хоррор. После первого анонса на трансляции в"
-      },
-      {
-        "date": "2026-11-19",
-        "datetime": "2026-11-19T07:55:11",
-        "title": "Dead by Daylight намекнула на возможную коллаборацию с Годзиллой в новом тизере",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110426461",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Разработчики Dead by Daylight опубликовали короткий тизер под названием «Опасность от незнакомцев». В ролике Дуайт сталкивается с чем-то пугающим, а в самом конце звучит рев, который фанаты мгновенно "
       }
     ],
     "latest": {
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T17:09:05",
-      "title": "Фанаты Dead by Daylight раскритиковали редизайн Фэн Мин из-за того, что героиню сделали слишком красивой",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852984659",
+      "date": "2026-12-03",
+      "datetime": "2026-12-03T16:41:35",
+      "title": "Dead by Daylight переделала образ 2B из NieR: Automata после критики игроков - обновлённый костюм стал ближе к оригиналу",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567572082",
       "author": "",
       "feed_label": "PlayGround.ru - официальная группа",
       "is_patch": false,
       "is_official": false,
-      "contents": "Обновленный образ популярной выжившей Фэн Мин, представленный студией Behaviour Interactive на выставке WePlay в Китае, вызвал волну возмущения в сообществе асимметричного хоррора Dead by Daylight. Вм"
+      "contents": "Behaviour Interactive выпустила патч 10.3.1 для Dead by Daylight, в котором не только исправила ряд ошибок и добавила новые возможности, но и переработала легендарный костюм 2B для Фэн Мин. Разработчи"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-01T10:25:24.941928"
+    "crawled_at": "2026-12-07T10:23:21.472105"
   }
 }
