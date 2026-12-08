@@ -1,20 +1,17 @@
 {
-  "snapshot_date": "2026-12-07T10:26:47+08:00",
+  "snapshot_date": "2026-12-08T11:00:13+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 40396,
+    "current_players": 39018,
     "positive_rate": 77.9,
-    "reviews_total": 959643,
+    "reviews_total": 959793,
     "recent_reviews": null,
     "recent_positive_rate": null,
     "price_label": "¥ 37.50",
     "release_date": "2016 年 6 月 14 日",
     "genres": [
       "动作"
-    ],
-    "peak_24h": 61787,
-    "avg_30d": 42297,
-    "all_time_peak": 168845
+    ]
   },
   "operations": [
     {
@@ -106,52 +103,7 @@
       "contents": "Студия Behaviour Interactive представила новый трейлер Dead by Daylight, посвящённый предстоящему кроссоверу с хоррор-франшизой «Ужасающий» (Terrifier). Тематический контент появится в асимметричном м"
     }
   ],
-  "patches": [
-    {
-      "date": "2026-12-02",
-      "timestamp": 1796141010,
-      "title": "10.3.1 | Bugfix Patch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
-      "author": "Goblin_BHVR",
-      "feed_label": "Community Announcements",
-      "feed_type": "官方",
-      "is_patch": true,
-      "contents": "Content New Survivor Perks: [*] Best Gift Ever : [*] At the start of the trial, you earn 4/5/6 Tokens . [/*][*] The first time you drop an Item of each type, spend 1 Token , then the dropped item is consumed. Then, based on the item type: [*] Flashlight - Whenever you pallet-stun the Killer, they ar"
-    },
-    {
-      "date": "2026-11-25",
-      "timestamp": 1795539699,
-      "title": "10.3.0 | Terrifier Patch Notes",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447019",
-      "author": "rblanchard_bhvr",
-      "feed_label": "Community Announcements",
-      "feed_type": "官方",
-      "is_patch": true,
-      "contents": "Content New Killer: The Terrifier POWER: BAG OF TOYS Hold the Ability Button to open the Bag of Toys and choose from 2 Toys . New Toys are randomly available each time the bag is opened. Closing the bag triggers a 10s cooldown. SPECIAL ITEMS: TOYS Each Toy is single-use. Acid Bottle Hold Power Butto"
-    },
-    {
-      "date": "2026-11-20",
-      "timestamp": 1795186835,
-      "title": "PTB-to-Live Update | The Terrifier",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110432541",
-      "author": "Donnary21st",
-      "feed_label": "Community Announcements",
-      "feed_type": "官方",
-      "is_patch": true,
-      "contents": "Coming away from the 10.3.0 PTB, we saw how much of a blast you had testing out (and coming face-to-face with) The Terrifier's Bag of Toys! With the release of 10.3.0 right around the corner, we wanted to give you a sneak peek at the Killer Power and addon changes you can expect to see. The Terrifie"
-    },
-    {
-      "date": "2026-11-10",
-      "timestamp": 1794251336,
-      "title": "10.2.2b Backend Patch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643356687",
-      "author": "rblanchard_bhvr",
-      "feed_label": "Community Announcements",
-      "feed_type": "官方",
-      "is_patch": true,
-      "contents": "Towards the end of October, we released a small balance patch using our new Backend Tunables system, adjusting The Executioner and The Good Guy. After working through your feedback and watching both of them in action, we’d like to further refine those changes. First, let’s get a quick recap of what "
-    }
-  ],
+  "patches": [],
   "trends": [
     {
       "month": "2026-01",
@@ -180,38 +132,8 @@
     },
     {
       "month": "2026-06",
-      "avg_players": 71077,
-      "peak_players": 168845
-    },
-    {
-      "month": "2026-07",
-      "avg_players": 70813,
-      "peak_players": 121937
-    },
-    {
-      "month": "2026-08",
-      "avg_players": 57800,
-      "peak_players": 99887
-    },
-    {
-      "month": "2026-09",
-      "avg_players": 47610,
-      "peak_players": 75951
-    },
-    {
-      "month": "2026-10",
-      "avg_players": 47884,
-      "peak_players": 79512
-    },
-    {
-      "month": "2026-11",
-      "avg_players": 43201,
-      "peak_players": 75979
-    },
-    {
-      "month": "2026-12",
-      "avg_players": 42297,
-      "peak_players": 74319
+      "avg_players": 53145,
+      "peak_players": 104001
     }
   ],
   "store": {
@@ -239,13 +161,13 @@
     ]
   },
   "reviews": {
-    "total_reviews": 959643,
-    "positive": 747956,
-    "negative": 211687,
+    "total_reviews": 959793,
+    "positive": 748061,
+    "negative": 211732,
     "positive_rate": 77.9,
     "recent_reviews": null,
     "recent_positive_rate": null
   },
-  "ccu": 40396,
-  "crawled_at": "2026-12-07T10:23:04.400215"
+  "ccu": 39018,
+  "crawled_at": "2026-12-08T11:00:13.349867"
 }
