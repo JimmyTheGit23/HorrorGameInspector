@@ -7,19 +7,19 @@
       "type": "game",
       "short_description": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
       "short_description_en": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1793278962",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
       "developers": [
         "semiwork"
       ],
       "publishers": [
         "semiwork"
       ],
-      "price": "¥ 35.00",
-      "price_en": "¥ 35.00",
+      "price": "¥ 22.75",
+      "price_en": "¥ 22.75",
       "release_date": "2025 年 2 月 26 日",
       "release_date_en": "26 Feb, 2025",
       "metacritic": null,
-      "recommendations": 359580,
+      "recommendations": 359837,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -69,18 +69,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 16072
+      "ccu": 13466
     },
     "reviews": {
-      "total_reviews": 448301,
-      "positive": 430388,
-      "negative": 17913,
+      "total_reviews": 448611,
+      "positive": 430668,
+      "negative": 17943,
       "positive_rate": 96.0,
-      "recent_reviews": 10494,
-      "recent_positive_rate": 96.5
+      "recent_reviews": 10123,
+      "recent_positive_rate": 96.6
     },
-    "ccu": 16072,
-    "crawled_at": "2026-12-08T10:54:38.343297"
+    "ccu": 13466,
+    "crawled_at": "2026-12-11T11:38:43.218063"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -102,7 +102,7 @@
       "release_date": "2023 年 10 月 23 日",
       "release_date_en": "23 Oct, 2023",
       "metacritic": null,
-      "recommendations": 412595,
+      "recommendations": 412596,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -142,18 +142,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 3809
+      "ccu": 2888
     },
     "reviews": {
-      "total_reviews": 512400,
-      "positive": 496649,
-      "negative": 15751,
+      "total_reviews": 512417,
+      "positive": 496660,
+      "negative": 15757,
       "positive_rate": 96.9,
-      "recent_reviews": 947,
-      "recent_positive_rate": 92.0
+      "recent_reviews": 921,
+      "recent_positive_rate": 91.9
     },
-    "ccu": 3809,
-    "crawled_at": "2026-12-08T10:55:13.047495"
+    "ccu": 2888,
+    "crawled_at": "2026-12-11T11:39:04.623869"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -163,7 +163,7 @@
       "type": "game",
       "short_description": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
       "short_description_en": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/8fc6642a091321343695b2273f8f7137c5d26483/header_alt_assets_14.jpg?t=1795522435",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201",
       "developers": [
         "Kinetic Games"
       ],
@@ -175,7 +175,7 @@
       "release_date": "2020 年 9 月 18 日",
       "release_date_en": "18 Sep, 2020",
       "metacritic": null,
-      "recommendations": 689365,
+      "recommendations": 689568,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -241,18 +241,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 9664
+      "ccu": 11210
     },
     "reviews": {
-      "total_reviews": 846526,
-      "positive": 798543,
-      "negative": 47983,
+      "total_reviews": 846812,
+      "positive": 798803,
+      "negative": 48009,
       "positive_rate": 94.3,
-      "recent_reviews": 3245,
-      "recent_positive_rate": 92.9
+      "recent_reviews": 3359,
+      "recent_positive_rate": 92.8
     },
-    "ccu": 9664,
-    "crawled_at": "2026-12-08T10:55:45.882553"
+    "ccu": 11210,
+    "crawled_at": "2026-12-11T11:39:26.759396"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -278,7 +278,7 @@
       "release_date": "2024 年 4 月 1 日",
       "release_date_en": "1 Apr, 2024",
       "metacritic": null,
-      "recommendations": 73773,
+      "recommendations": 73789,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -318,18 +318,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 504
+      "ccu": 421
     },
     "reviews": {
-      "total_reviews": 165031,
-      "positive": 154633,
-      "negative": 10398,
+      "total_reviews": 165057,
+      "positive": 154648,
+      "negative": 10409,
       "positive_rate": 93.7,
-      "recent_reviews": 629,
-      "recent_positive_rate": 85.4
+      "recent_reviews": 626,
+      "recent_positive_rate": 85.1
     },
-    "ccu": 504,
-    "crawled_at": "2026-12-08T10:56:17.842938"
+    "ccu": 421,
+    "crawled_at": "2026-12-11T11:39:49.350636"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -398,7 +398,7 @@
       "recent_positive_rate": null
     },
     "ccu": 0,
-    "crawled_at": "2026-12-08T10:56:51.621177"
+    "crawled_at": "2026-12-11T11:40:16.869477"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -420,7 +420,7 @@
       "release_date": "2021 年 8 月 11 日",
       "release_date_en": "11 Aug, 2021",
       "metacritic": null,
-      "recommendations": 198182,
+      "recommendations": 198183,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -460,17 +460,17 @@
       ]
     },
     "steamspy": {
-      "ccu": 9493
+      "ccu": 10718
     },
     "reviews": {
-      "total_reviews": 344984,
-      "positive": 238743,
-      "negative": 106241,
+      "total_reviews": 344998,
+      "positive": 238750,
+      "negative": 106248,
       "positive_rate": 69.2,
-      "recent_reviews": 1099,
-      "recent_positive_rate": 73.1
+      "recent_reviews": 1079,
+      "recent_positive_rate": 72.8
     },
-    "ccu": 9493,
-    "crawled_at": "2026-12-08T10:57:25.218245"
+    "ccu": 10718,
+    "crawled_at": "2026-12-11T11:40:39.019291"
   }
 }

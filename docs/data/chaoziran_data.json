@@ -137,7 +137,7 @@
     "taptap": {
       "app_id": 714123,
       "source": "taptap_webpage",
-      "fans_count": 13522628,
+      "fans_count": 13522642,
       "review_count": 47543,
       "score": "7.2",
       "description": "超自然行动组是一款搜打撤游戏，TapTap 提供超自然行动组最新版官方正版下载，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，...",
@@ -321,7 +321,7 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "这还能玩吗？ Three AFKs entered the book. After entering, I was besieged by two Chang'es and a toad.",
+          "title_en": "Can this still be played? Three AFKs entered the book. After entering, I was besieged by two Chang'es and a toad.",
           "source_en": "TapTap Forum"
         },
         {
@@ -371,7 +371,7 @@
             "title": "南瓜入侵，幽魂大运来了！",
             "bvid": "BV1xCkfBjENz",
             "url": "https://www.bilibili.com/video/BV1xCkfBjENz",
-            "play": 5803371,
+            "play": 5803372,
             "like": 34806,
             "danmaku": 191,
             "author": "張某人ZSS",
@@ -384,7 +384,7 @@
             "title": "《低血糖》",
             "bvid": "BV1Z3p46FEKG",
             "url": "https://www.bilibili.com/video/BV1Z3p46FEKG",
-            "play": 5035463,
+            "play": 5035476,
             "like": 1449,
             "danmaku": 3,
             "author": "蛋仔-是暖冬啊",
@@ -410,7 +410,7 @@
             "title": "『666 居然是隐藏款』",
             "bvid": "BV1TtK96LEFv",
             "url": "https://www.bilibili.com/video/BV1TtK96LEFv",
-            "play": 3819201,
+            "play": 3819203,
             "like": 15796,
             "danmaku": 70,
             "author": "Gacha奈雪",
@@ -503,7 +503,7 @@
       },
       "app_store_rating": 4.3,
       "total_ratings": 4690,
-      "updated": "2026-12-11 11:34",
+      "updated": "2026-12-11 11:41",
       "name_en": "Tomb Busters"
     },
     "app_store_rankings": {
@@ -513,7 +513,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-11 11:33",
+        "updated": "2026-12-11 11:41",
         "name_en": "US"
       },
       "jp": {
@@ -522,7 +522,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-11 11:33",
+        "updated": "2026-12-11 11:41",
         "name_en": "Japan"
       },
       "kr": {
@@ -531,7 +531,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-11 11:34",
+        "updated": "2026-12-11 11:41",
         "name_en": "South Korea"
       },
       "tw": {
@@ -540,7 +540,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-11 11:34",
+        "updated": "2026-12-11 11:41",
         "name_en": "Taiwan, China"
       },
       "hk": {
@@ -549,7 +549,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-11 11:34",
+        "updated": "2026-12-11 11:41",
         "name_en": "Hong Kong, China"
       }
     },
@@ -561,8 +561,8 @@
         "free_games": 40,
         "grossing_overall": 63,
         "grossing_games": 31,
-        "updated": "2026-12-11 11:34",
-        "peak_grossing_games": 6,
+        "updated": "2026-12-11 11:41",
+        "peak_grossing_games": 31,
         "peak_free_overall": null
       }
     },
@@ -573,82 +573,21 @@
       "prev_close": 19.29,
       "change_pct": -1.19,
       "change_amt": -0.23,
-      "updated": "2026-12-11 11:33",
+      "updated": "2026-12-11 11:40",
       "name_en": "Giant Network"
     },
-    "new_content_tracker": [
-      {
-        "id": "角色重做",
-        "name": "角色重做",
-        "status": "announced",
-        "first_seen": "2026-12-11",
-        "launch_date": null,
-        "tags": [
-          "角色重做"
-        ],
-        "announcements": [
-          {
-            "title": "阿念重做登场！",
-            "date": "2026-12-11",
-            "source": "官网",
-            "url": "https://www.chaoziran.com/news/538",
-            "title_en": "A Nian’s rework is here!",
-            "source_en": "Official Site",
-            "link_status": "valid"
-          }
-        ],
-        "player_reactions": {
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0
-        },
-        "name_en": "Character Rework",
-        "tags_en": [
-          "Character Rework"
-        ]
-      },
-      {
-        "id": "新怪物",
-        "name": "新怪物",
-        "status": "teased",
-        "first_seen": "2026-12-11",
-        "launch_date": null,
-        "tags": [
-          "新怪物"
-        ],
-        "announcements": [
-          {
-            "title": "新怪物【鸭子】实机展示，追上了命都给你哦",
-            "date": "2026-12-11",
-            "source": "官网",
-            "url": "https://www.chaoziran.com/news/535",
-            "title_en": "The new monster [Duck] is shown in action. If you catch up, you will be given life.",
-            "source_en": "Official Site",
-            "link_status": "valid"
-          }
-        ],
-        "player_reactions": {
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0
-        },
-        "name_en": "New Monster",
-        "tags_en": [
-          "New Monster"
-        ]
-      }
-    ],
-    "crawled_at": "2026-12-11T11:34:28.380588",
+    "new_content_tracker": [],
+    "crawled_at": "2026-12-11T11:41:34.836785",
     "overseas": {
       "google_play": {
         "package_id": "com.game.tombbusters",
         "source": "Google Play",
         "url": "https://play.google.com/store/apps/details?id=com.game.tombbusters",
         "rating": 4.2,
-        "review_count": 1495,
+        "review_count": 1475,
         "description": "Hilarious Co-op Horror Extraction",
         "category": "FAMILY",
-        "crawled_at": "2026-12-08 10:59"
+        "crawled_at": "2026-12-11 11:42"
       },
       "google_play_reviews": [
         {
@@ -678,7 +617,7 @@
           "title": "okay VR horror games are no joke.",
           "video_id": "d7IZlnLTdww",
           "url": "https://www.youtube.com/watch?v=d7IZlnLTdww",
-          "views": "880,126 views",
+          "views": "883,730 views",
           "channel": "daukey",
           "published": "2y ago",
           "duration": "24:33"
@@ -687,7 +626,7 @@
           "title": "Tomb Busters - Nogla Won't Stay Away From Me!",
           "video_id": "EnuSSZ8nN4I",
           "url": "https://www.youtube.com/watch?v=EnuSSZ8nN4I",
-          "views": "519,752 views",
+          "views": "520,096 views",
           "channel": "VanossGaming",
           "published": "6mo ago",
           "duration": "27:18"
@@ -696,7 +635,7 @@
           "title": "THIS MOBILE LETHAL-LIKE IS ACTUALLY HILARIOUS!!! | Tomb Busters (w/ Kyle & Squirrel)",
           "video_id": "O_JjLJQdGh0",
           "url": "https://www.youtube.com/watch?v=O_JjLJQdGh0",
-          "views": "438,593 views",
+          "views": "438,836 views",
           "channel": "CaRtOoNz",
           "published": "5mo ago",
           "duration": "1:26:18"
@@ -705,7 +644,7 @@
           "title": "Tomb Busters | Launch Gameplay Trailer",
           "video_id": "SozbL_ez72Y",
           "url": "https://www.youtube.com/watch?v=SozbL_ez72Y",
-          "views": "428,935 views",
+          "views": "428,970 views",
           "channel": "Tomb Busters",
           "published": "6mo ago",
           "duration": "0:56"
@@ -714,7 +653,7 @@
           "title": "Three Idiots VS Funniest New Horror Game",
           "video_id": "m6ENmCcWhBc",
           "url": "https://www.youtube.com/watch?v=m6ENmCcWhBc",
-          "views": "197,550 views",
+          "views": "198,130 views",
           "channel": "SeeReax",
           "published": "6mo ago",
           "duration": "43:39"
@@ -723,7 +662,7 @@
           "title": "Goofy Gang Explores SCARY TOMBS... (Tomb Busters)",
           "video_id": "l9WdUDC67bY",
           "url": "https://www.youtube.com/watch?v=l9WdUDC67bY",
-          "views": "196,834 views",
+          "views": "197,402 views",
           "channel": "Goofy Gang",
           "published": "6mo ago",
           "duration": "20:27"
@@ -732,7 +671,7 @@
           "title": "We Explored Cursed Tombs!",
           "video_id": "vJXmp4iKiD0",
           "url": "https://www.youtube.com/watch?v=vJXmp4iKiD0",
-          "views": "155,346 views",
+          "views": "156,958 views",
           "channel": "daukeytoo",
           "published": "6mo ago",
           "duration": "26:47"
@@ -741,7 +680,7 @@
           "title": "MARCEL KNOWS HIS FRIENDS TOO WELL!",
           "video_id": "QPOYv5LH884",
           "url": "https://www.youtube.com/watch?v=QPOYv5LH884",
-          "views": "226,687 views",
+          "views": "226,714 views",
           "channel": "Terroriser",
           "published": "5mo ago",
           "duration": "23:43"
@@ -750,7 +689,7 @@
           "title": "Three Idiots vs Monster Game",
           "video_id": "aLCnmer5Kcs",
           "url": "https://www.youtube.com/watch?v=aLCnmer5Kcs",
-          "views": "122,292 views",
+          "views": "122,411 views",
           "channel": "Rhymestyle",
           "published": "6mo ago",
           "duration": "24:34"
@@ -759,7 +698,7 @@
           "title": "Three Idiots VS Tomb Busters",
           "video_id": "vkWatJzT3U0",
           "url": "https://www.youtube.com/watch?v=vkWatJzT3U0",
-          "views": "113,249 views",
+          "views": "113,394 views",
           "channel": "DotoDoya",
           "published": "6mo ago",
           "duration": "21:44"
@@ -777,7 +716,7 @@
         "us": {
           "name": "美国",
           "rating": 4.57,
-          "rating_count": 1098,
+          "rating_count": 1100,
           "current_version": "1.34.29",
           "price": "Free",
           "genre": "Games"
@@ -785,7 +724,7 @@
         "jp": {
           "name": "日本",
           "rating": 4.44,
-          "rating_count": 3284,
+          "rating_count": 3287,
           "current_version": "1.34.29",
           "price": "無料",
           "genre": "Games"
@@ -856,8 +795,8 @@
           "rating_count": 0
         }
       },
-      "crawled_at": "2026-12-08T10:59:52.108732",
-      "crawled_date": "2026-12-08"
+      "crawled_at": "2026-12-11T11:42:57.222078",
+      "crawled_date": "2026-12-11"
     }
   }
 }
