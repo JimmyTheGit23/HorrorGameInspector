@@ -1,12 +1,6 @@
 {
   "R.E.P.O.": [
     {
-      "date": "2026-09-11",
-      "ccu": 14850,
-      "positive_rate": 96.0,
-      "total_reviews": 422684
-    },
-    {
       "date": "2026-09-14",
       "ccu": 18751,
       "positive_rate": 96.0,
@@ -179,15 +173,15 @@
       "ccu": 13466,
       "positive_rate": 96.0,
       "total_reviews": 448611
+    },
+    {
+      "date": "2026-12-14",
+      "ccu": 18225,
+      "positive_rate": 96.0,
+      "total_reviews": 449073
     }
   ],
   "Lethal Company": [
-    {
-      "date": "2026-09-11",
-      "ccu": 2722,
-      "positive_rate": 97.0,
-      "total_reviews": 510783
-    },
     {
       "date": "2026-09-14",
       "ccu": 4189,
@@ -361,15 +355,15 @@
       "ccu": 2888,
       "positive_rate": 96.9,
       "total_reviews": 512417
+    },
+    {
+      "date": "2026-12-14",
+      "ccu": 4597,
+      "positive_rate": 96.9,
+      "total_reviews": 512471
     }
   ],
   "Phasmophobia": [
-    {
-      "date": "2026-09-11",
-      "ccu": 8657,
-      "positive_rate": 94.4,
-      "total_reviews": 839085
-    },
     {
       "date": "2026-09-14",
       "ccu": 10734,
@@ -543,15 +537,15 @@
       "ccu": 11210,
       "positive_rate": 94.3,
       "total_reviews": 846812
+    },
+    {
+      "date": "2026-12-14",
+      "ccu": 14888,
+      "positive_rate": 94.3,
+      "total_reviews": 847016
     }
   ],
   "Content Warning": [
-    {
-      "date": "2026-09-11",
-      "ccu": 626,
-      "positive_rate": 93.8,
-      "total_reviews": 163272
-    },
     {
       "date": "2026-09-14",
       "ccu": 851,
@@ -725,15 +719,15 @@
       "ccu": 421,
       "positive_rate": 93.7,
       "total_reviews": 165057
+    },
+    {
+      "date": "2026-12-14",
+      "ccu": 524,
+      "positive_rate": 93.7,
+      "total_reviews": 165097
     }
   ],
   "FEEDERS": [
-    {
-      "date": "2026-09-11",
-      "ccu": 0,
-      "positive_rate": 69.2,
-      "total_reviews": 13
-    },
     {
       "date": "2026-09-14",
       "ccu": 0,
@@ -907,15 +901,15 @@
       "ccu": 0,
       "positive_rate": 66.7,
       "total_reviews": 12
+    },
+    {
+      "date": "2026-12-14",
+      "ccu": 0,
+      "positive_rate": 66.7,
+      "total_reviews": 12
     }
   ],
   "NARAKA: BLADEPOINT": [
-    {
-      "date": "2026-09-11",
-      "ccu": 8971,
-      "positive_rate": 73.3,
-      "total_reviews": 302710
-    },
     {
       "date": "2026-09-14",
       "ccu": 7361,
@@ -1089,6 +1083,12 @@
       "ccu": 10718,
       "positive_rate": 69.2,
       "total_reviews": 344998
+    },
+    {
+      "date": "2026-12-14",
+      "ccu": 6606,
+      "positive_rate": 69.2,
+      "total_reviews": 345041
     }
   ]
 }

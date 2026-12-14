@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-11T11:43:15.018892"
+    "crawled_at": "2026-12-14T10:19:06.824536"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,11 +501,22 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-11T11:43:16.952701"
+    "crawled_at": "2026-12-14T10:19:09.057921"
   },
   "Phasmophobia": {
     "appid": 739630,
     "all": [
+      {
+        "date": "2026-12-12",
+        "datetime": "2026-12-12T04:07:27",
+        "title": "Phasmophobia запустила \"Зимнюю шутку\" с четырьмя уик-эндами удвоенного опыта",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137121140",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "Kinetic Games объявила о старте ежегодного события «Зимняя шутка» в Phasmophobia. В его рамках игроков ждут четыре уик-энда с удвоенным опытом — первый начинается уже 11 декабря. Разработчики прислуша"
+      },
       {
         "date": "2026-12-08",
         "datetime": "2026-12-08T21:19:45",
@@ -604,17 +615,6 @@
         "is_patch": false,
         "is_official": false,
         "contents": "Сообщество Phasmophobia собрало более 200 тысяч долларов в рамках благотворительной акции Ghost Hunts for Hearts. Все средства направят American Heart Association, которая занимается борьбой с сердечн"
-      },
-      {
-        "date": "2026-11-10",
-        "datetime": "2026-11-10T19:17:09",
-        "title": "Phasmophobia raises over $200,000 for charity in the annual Ghost Hunts for Hearts collaboration with the American Heart Association",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1848664643359036",
-        "author": "Elie Gould",
-        "feed_label": "PC Gamer",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "It's the second year for <a href=\"https://www.pcgamer.com/uk/phasmophobia/\">Phasmophobia's</a> Ghost Hunts for Hearts event in which players come together to raise money for the American Heart Associa"
       }
     ],
     "patches": [
@@ -632,6 +632,17 @@
     ],
     "announcements": [
       {
+        "date": "2026-12-12",
+        "datetime": "2026-12-12T04:07:27",
+        "title": "Phasmophobia запустила \"Зимнюю шутку\" с четырьмя уик-эндами удвоенного опыта",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137121140",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "Kinetic Games объявила о старте ежегодного события «Зимняя шутка» в Phasmophobia. В его рамках игроков ждут четыре уик-энда с удвоенным опытом — первый начинается уже 11 декабря. Разработчики прислуша"
+      },
+      {
         "date": "2026-12-08",
         "datetime": "2026-12-08T21:19:45",
         "title": "Phasmophobia получила декабрьское обновление с переработкой 42 Edgefield Road и обновлением персонажей",
@@ -718,29 +729,18 @@
         "is_patch": false,
         "is_official": false,
         "contents": "Сообщество Phasmophobia собрало более 200 тысяч долларов в рамках благотворительной акции Ghost Hunts for Hearts. Все средства направят American Heart Association, которая занимается борьбой с сердечн"
-      },
-      {
-        "date": "2026-11-10",
-        "datetime": "2026-11-10T19:17:09",
-        "title": "Phasmophobia raises over $200,000 for charity in the annual Ghost Hunts for Hearts collaboration with the American Heart Association",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1848664643359036",
-        "author": "Elie Gould",
-        "feed_label": "PC Gamer",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "It's the second year for <a href=\"https://www.pcgamer.com/uk/phasmophobia/\">Phasmophobia's</a> Ghost Hunts for Hearts event in which players come together to raise money for the American Heart Associa"
       }
     ],
     "latest": {
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T21:19:45",
-      "title": "Phasmophobia получила декабрьское обновление с переработкой 42 Edgefield Road и обновлением персонажей",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567591267",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T04:07:27",
+      "title": "Phasmophobia запустила \"Зимнюю шутку\" с четырьмя уик-эндами удвоенного опыта",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137121140",
       "author": "",
       "feed_label": "PlayGround.ru - официальная группа",
       "is_patch": false,
       "is_official": false,
-      "contents": "Kinetic Games выпустила последнее обновление Phasmophobia в 2026 году. Патч v0.21.0.0 доступен на всех платформах и включает переработку карты 42 Edgefield Road, крупное обновление внешнего вида персо"
+      "contents": "Kinetic Games объявила о старте ежегодного события «Зимняя шутка» в Phasmophobia. В его рамках игроков ждут четыре уик-энда с удвоенным опытом — первый начинается уже 11 декабря. Разработчики прислуша"
     },
     "latest_patch": {
       "date": "2026-11-27",
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Ghost Hunters, we have deployed a fix for Steam that addresses an issue that caused a black screen for users with Eye Adaptation enabled. This was related to a compatibility issue with graphics cards "
     },
-    "crawled_at": "2026-12-11T11:43:19.135357"
+    "crawled_at": "2026-12-14T10:19:11.224694"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-11T11:43:21.289506"
+    "crawled_at": "2026-12-14T10:19:13.459627"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,7 +1256,7 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-11T11:43:23.268933"
+    "crawled_at": "2026-12-14T10:19:15.541043"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -1497,7 +1497,7 @@
       "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-11T11:43:25.765785"
+    "crawled_at": "2026-12-14T10:19:17.777485"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to Live Balance Updates! This time, we're tackling a few different a"
     },
-    "crawled_at": "2026-12-11T11:43:27.687102"
+    "crawled_at": "2026-12-14T10:19:20.074225"
   }
 }

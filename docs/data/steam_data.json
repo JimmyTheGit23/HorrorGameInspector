@@ -69,18 +69,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 13466
+      "ccu": 18225
     },
     "reviews": {
-      "total_reviews": 448611,
-      "positive": 430668,
-      "negative": 17943,
+      "total_reviews": 449073,
+      "positive": 431099,
+      "negative": 17974,
       "positive_rate": 96.0,
-      "recent_reviews": 10123,
+      "recent_reviews": 9978,
       "recent_positive_rate": 96.6
     },
-    "ccu": 13466,
-    "crawled_at": "2026-12-11T11:38:43.218063"
+    "ccu": 18225,
+    "crawled_at": "2026-12-14T10:14:07.432540"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -142,18 +142,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 2888
+      "ccu": 4597
     },
     "reviews": {
-      "total_reviews": 512417,
-      "positive": 496660,
-      "negative": 15757,
+      "total_reviews": 512471,
+      "positive": 496705,
+      "negative": 15766,
       "positive_rate": 96.9,
-      "recent_reviews": 921,
+      "recent_reviews": 940,
       "recent_positive_rate": 91.9
     },
-    "ccu": 2888,
-    "crawled_at": "2026-12-11T11:39:04.623869"
+    "ccu": 4597,
+    "crawled_at": "2026-12-14T10:14:32.499627"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -175,7 +175,7 @@
       "release_date": "2020 年 9 月 18 日",
       "release_date_en": "18 Sep, 2020",
       "metacritic": null,
-      "recommendations": 689568,
+      "recommendations": 689729,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -241,18 +241,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 11210
+      "ccu": 14888
     },
     "reviews": {
-      "total_reviews": 846812,
-      "positive": 798803,
-      "negative": 48009,
+      "total_reviews": 847016,
+      "positive": 798985,
+      "negative": 48031,
       "positive_rate": 94.3,
-      "recent_reviews": 3359,
+      "recent_reviews": 3439,
       "recent_positive_rate": 92.8
     },
-    "ccu": 11210,
-    "crawled_at": "2026-12-11T11:39:26.759396"
+    "ccu": 14888,
+    "crawled_at": "2026-12-14T10:14:55.709637"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -278,7 +278,7 @@
       "release_date": "2024 年 4 月 1 日",
       "release_date_en": "1 Apr, 2024",
       "metacritic": null,
-      "recommendations": 73789,
+      "recommendations": 73831,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -318,18 +318,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 421
+      "ccu": 524
     },
     "reviews": {
-      "total_reviews": 165057,
-      "positive": 154648,
-      "negative": 10409,
+      "total_reviews": 165097,
+      "positive": 154676,
+      "negative": 10421,
       "positive_rate": 93.7,
-      "recent_reviews": 626,
-      "recent_positive_rate": 85.1
+      "recent_reviews": 647,
+      "recent_positive_rate": 85.0
     },
-    "ccu": 421,
-    "crawled_at": "2026-12-11T11:39:49.350636"
+    "ccu": 524,
+    "crawled_at": "2026-12-14T10:15:17.914944"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -398,7 +398,7 @@
       "recent_positive_rate": null
     },
     "ccu": 0,
-    "crawled_at": "2026-12-11T11:40:16.869477"
+    "crawled_at": "2026-12-14T10:15:45.667016"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -420,7 +420,7 @@
       "release_date": "2021 年 8 月 11 日",
       "release_date_en": "11 Aug, 2021",
       "metacritic": null,
-      "recommendations": 198183,
+      "recommendations": 198186,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -460,17 +460,17 @@
       ]
     },
     "steamspy": {
-      "ccu": 10718
+      "ccu": 6606
     },
     "reviews": {
-      "total_reviews": 344998,
-      "positive": 238750,
-      "negative": 106248,
+      "total_reviews": 345041,
+      "positive": 238773,
+      "negative": 106268,
       "positive_rate": 69.2,
-      "recent_reviews": 1079,
-      "recent_positive_rate": 72.8
+      "recent_reviews": 1097,
+      "recent_positive_rate": 72.0
     },
-    "ccu": 10718,
-    "crawled_at": "2026-12-11T11:40:39.019291"
+    "ccu": 6606,
+    "crawled_at": "2026-12-14T10:16:09.826529"
   }
 }
