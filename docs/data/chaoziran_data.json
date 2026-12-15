@@ -133,7 +133,7 @@
     "taptap": {
       "app_id": 714123,
       "source": "taptap_webpage",
-      "fans_count": 13565578,
+      "fans_count": 13565601,
       "review_count": 47872,
       "score": "7.3",
       "description": "超自然行动组是一款搜打撤游戏，TapTap 提供超自然行动组最新版官方正版下载，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，...",
@@ -380,7 +380,7 @@
             "title": "《低血糖》",
             "bvid": "BV1Z3p46FEKG",
             "url": "https://www.bilibili.com/video/BV1Z3p46FEKG",
-            "play": 5066448,
+            "play": 5066457,
             "like": 1458,
             "danmaku": 3,
             "author": "蛋仔-是暖冬啊",
@@ -393,7 +393,7 @@
             "title": "教会你们如何在超自然找到大佬",
             "bvid": "BV1d2tGz2E3Z",
             "url": "https://www.bilibili.com/video/BV1d2tGz2E3Z",
-            "play": 4749417,
+            "play": 4749418,
             "like": 32275,
             "danmaku": 427,
             "author": "中二的小溢",
@@ -406,7 +406,7 @@
             "title": "『666 居然是隐藏款』",
             "bvid": "BV1TtK96LEFv",
             "url": "https://www.bilibili.com/video/BV1TtK96LEFv",
-            "play": 3835323,
+            "play": 3835327,
             "like": 15868,
             "danmaku": 70,
             "author": "Gacha奈雪",
@@ -419,8 +419,8 @@
             "title": "超自然行动组怪物图鉴第六期「小熊猫」",
             "bvid": "BV1QCjiz2Evq",
             "url": "https://www.bilibili.com/video/BV1QCjiz2Evq",
-            "play": 3764334,
-            "like": 16960,
+            "play": 3764336,
+            "like": 16961,
             "danmaku": 236,
             "author": "就是黄大毛",
             "duration": "1:45",
@@ -432,7 +432,7 @@
             "title": "本来想卖掉大鹅、看到眼神心软了",
             "bvid": "BV1Wv6bBWEmn",
             "url": "https://www.bilibili.com/video/BV1Wv6bBWEmn",
-            "play": 3523161,
+            "play": 3523162,
             "like": 115676,
             "danmaku": 1705,
             "author": "虎熊寺",
@@ -499,7 +499,7 @@
       },
       "app_store_rating": 4.3,
       "total_ratings": 4712,
-      "updated": "2026-12-15 10:53",
+      "updated": "2026-12-15 11:02",
       "name_en": "Tomb Busters"
     },
     "app_store_rankings": {
@@ -509,7 +509,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-15 10:53",
+        "updated": "2026-12-15 11:02",
         "name_en": "US"
       },
       "jp": {
@@ -518,7 +518,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-15 10:53",
+        "updated": "2026-12-15 11:02",
         "name_en": "Japan"
       },
       "kr": {
@@ -527,7 +527,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-15 10:53",
+        "updated": "2026-12-15 11:02",
         "name_en": "South Korea"
       },
       "tw": {
@@ -536,7 +536,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-15 10:53",
+        "updated": "2026-12-15 11:02",
         "name_en": "Taiwan, China"
       },
       "hk": {
@@ -545,7 +545,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-15 10:53",
+        "updated": "2026-12-15 11:02",
         "name_en": "Hong Kong, China"
       }
     },
@@ -557,84 +557,23 @@
         "free_games": 40,
         "grossing_overall": 63,
         "grossing_games": 32,
-        "updated": "2026-12-15 10:53",
-        "peak_grossing_games": 6,
+        "updated": "2026-12-15 11:02",
+        "peak_grossing_games": 27,
         "peak_free_overall": null
       }
     },
     "stock_price": {
       "code": "SZ002558",
       "name": "巨人网络",
-      "price": 19.22,
+      "price": 19.21,
       "prev_close": 19.65,
-      "change_pct": -2.19,
-      "change_amt": -0.43,
-      "updated": "2026-12-15 10:52",
+      "change_pct": -2.24,
+      "change_amt": -0.44,
+      "updated": "2026-12-15 11:02",
       "name_en": "Giant Network"
     },
-    "new_content_tracker": [
-      {
-        "id": "角色重做",
-        "name": "角色重做",
-        "status": "announced",
-        "first_seen": "2026-12-15",
-        "launch_date": null,
-        "tags": [
-          "角色重做"
-        ],
-        "announcements": [
-          {
-            "title": "阿念重做登场！",
-            "date": "2026-12-15",
-            "source": "官网",
-            "url": "https://www.chaoziran.com/news/538",
-            "title_en": "阿念重做登场！",
-            "source_en": "Official Site",
-            "link_status": "valid"
-          }
-        ],
-        "player_reactions": {
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0
-        },
-        "name_en": "Character Rework",
-        "tags_en": [
-          "Character Rework"
-        ]
-      },
-      {
-        "id": "新怪物",
-        "name": "新怪物",
-        "status": "teased",
-        "first_seen": "2026-12-15",
-        "launch_date": null,
-        "tags": [
-          "新怪物"
-        ],
-        "announcements": [
-          {
-            "title": "新怪物【鸭子】实机展示，追上了命都给你哦",
-            "date": "2026-12-15",
-            "source": "官网",
-            "url": "https://www.chaoziran.com/news/535",
-            "title_en": "新怪物【鸭子】实机展示，追上了命都给你哦",
-            "source_en": "Official Site",
-            "link_status": "valid"
-          }
-        ],
-        "player_reactions": {
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0
-        },
-        "name_en": "New Monster",
-        "tags_en": [
-          "New Monster"
-        ]
-      }
-    ],
-    "crawled_at": "2026-12-15T10:53:38.854740",
+    "new_content_tracker": [],
+    "crawled_at": "2026-12-15T11:02:53.265726",
     "overseas": {
       "google_play": {
         "package_id": "com.game.tombbusters",
@@ -644,7 +583,7 @@
         "review_count": 1483,
         "description": "Hilarious Co-op Horror Extraction",
         "category": "FAMILY",
-        "crawled_at": "2026-12-15 10:54"
+        "crawled_at": "2026-12-15 11:03"
       },
       "google_play_reviews": [
         {
@@ -692,7 +631,7 @@
           "title": "THIS MOBILE LETHAL-LIKE IS ACTUALLY HILARIOUS!!! | Tomb Busters (w/ Kyle & Squirrel)",
           "video_id": "O_JjLJQdGh0",
           "url": "https://www.youtube.com/watch?v=O_JjLJQdGh0",
-          "views": "439,205 views",
+          "views": "439,241 views",
           "channel": "CaRtOoNz",
           "published": "5mo ago",
           "duration": "1:26:18"
@@ -773,7 +712,7 @@
         "us": {
           "name": "美国",
           "rating": 4.57,
-          "rating_count": 1106,
+          "rating_count": 1108,
           "current_version": "1.34.29",
           "price": "Free",
           "genre": "Games"
@@ -852,7 +791,7 @@
           "rating_count": 0
         }
       },
-      "crawled_at": "2026-12-15T10:55:51.158273",
+      "crawled_at": "2026-12-15T11:04:51.541493",
       "crawled_date": "2026-12-15"
     }
   }
