@@ -1,10 +1,10 @@
 {
-  "snapshot_date": "2026-12-15T11:05:08+08:00",
+  "snapshot_date": "2026-12-18T11:09:18+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 38876,
+    "current_players": 35623,
     "positive_rate": 77.9,
-    "reviews_total": 960951,
+    "reviews_total": 961398,
     "recent_reviews": null,
     "recent_positive_rate": null,
     "price_label": "¥ 37.50",
@@ -14,6 +14,17 @@
     ]
   },
   "operations": [
+    {
+      "date": "2026-12-15",
+      "timestamp": 1797325200,
+      "title": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
+      "author": "SteamDB",
+      "feed_label": "SteamDB",
+      "feed_type": "媒体",
+      "is_patch": false,
+      "contents": "<a href=\"https://steamdb.info/topsellers/2026W51/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/4150720/charts/?utm_source=Steam&utm_medium=Steam&u"
+    },
     {
       "date": "2026-12-11",
       "timestamp": 1796928660,
@@ -90,20 +101,20 @@
       "feed_type": "媒体",
       "is_patch": false,
       "contents": "Обновленный образ популярной выжившей Фэн Мин, представленный студией Behaviour Interactive на выставке WePlay в Китае, вызвал волну возмущения в сообществе асимметричного хоррора Dead by Daylight. Вм"
-    },
-    {
-      "date": "2026-11-25",
-      "timestamp": 1795555220,
-      "title": "The Terrifier Chapter is now available on Steam!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447868",
-      "author": "linda_bhvr",
-      "feed_label": "Community Announcements",
-      "feed_type": "官方",
-      "is_patch": false,
-      "contents": "Dead by Daylight: Terrifier brings horror icons The Terrifier and Sienna Shaw into The Fog alongside a new original Map, Hartshorne Mall. Purchasing this add-on unlocks the Art Crispies Cereal charm a"
     }
   ],
   "patches": [
+    {
+      "date": "2026-12-17",
+      "timestamp": 1797519766,
+      "title": "Live Balance Update | December 17, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
+      "author": "Goblin_BHVR",
+      "feed_label": "Community Announcements",
+      "feed_type": "官方",
+      "is_patch": true,
+      "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
+    },
     {
       "date": "2026-12-11",
       "timestamp": 1796918619,
@@ -173,13 +184,13 @@
     ]
   },
   "reviews": {
-    "total_reviews": 960951,
-    "positive": 748864,
-    "negative": 212087,
+    "total_reviews": 961398,
+    "positive": 749146,
+    "negative": 212252,
     "positive_rate": 77.9,
     "recent_reviews": null,
     "recent_positive_rate": null
   },
-  "ccu": 38876,
-  "crawled_at": "2026-12-15T11:05:08.679993"
+  "ccu": 35623,
+  "crawled_at": "2026-12-18T11:09:18.454244"
 }

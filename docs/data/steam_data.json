@@ -19,7 +19,7 @@
       "release_date": "2025 年 2 月 26 日",
       "release_date_en": "26 Feb, 2025",
       "metacritic": null,
-      "recommendations": 360306,
+      "recommendations": 360677,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -69,18 +69,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 16158
+      "ccu": 15834
     },
     "reviews": {
-      "total_reviews": 449190,
-      "positive": 431209,
-      "negative": 17981,
+      "total_reviews": 449635,
+      "positive": 431622,
+      "negative": 18013,
       "positive_rate": 96.0,
-      "recent_reviews": 9859,
+      "recent_reviews": 9700,
       "recent_positive_rate": 96.6
     },
-    "ccu": 16158,
-    "crawled_at": "2026-12-15T10:59:51.882421"
+    "ccu": 15834,
+    "crawled_at": "2026-12-18T11:04:16.720406"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -102,7 +102,7 @@
       "release_date": "2023 年 10 月 23 日",
       "release_date_en": "23 Oct, 2023",
       "metacritic": null,
-      "recommendations": 412647,
+      "recommendations": 412675,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -142,18 +142,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 3982
+      "ccu": 3583
     },
     "reviews": {
-      "total_reviews": 512480,
-      "positive": 496709,
-      "negative": 15771,
+      "total_reviews": 512523,
+      "positive": 496743,
+      "negative": 15780,
       "positive_rate": 96.9,
-      "recent_reviews": 928,
-      "recent_positive_rate": 91.9
+      "recent_reviews": 913,
+      "recent_positive_rate": 91.1
     },
-    "ccu": 3982,
-    "crawled_at": "2026-12-15T11:00:14.159637"
+    "ccu": 3583,
+    "crawled_at": "2026-12-18T11:04:38.303761"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -175,7 +175,7 @@
       "release_date": "2020 年 9 月 18 日",
       "release_date_en": "18 Sep, 2020",
       "metacritic": null,
-      "recommendations": 689762,
+      "recommendations": 689882,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -241,18 +241,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 11957
+      "ccu": 10224
     },
     "reviews": {
-      "total_reviews": 847061,
-      "positive": 799027,
-      "negative": 48034,
+      "total_reviews": 847229,
+      "positive": 799176,
+      "negative": 48053,
       "positive_rate": 94.3,
-      "recent_reviews": 3432,
-      "recent_positive_rate": 92.8
+      "recent_reviews": 3437,
+      "recent_positive_rate": 92.7
     },
-    "ccu": 11957,
-    "crawled_at": "2026-12-15T11:00:34.794494"
+    "ccu": 10224,
+    "crawled_at": "2026-12-18T11:05:04.041049"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -273,12 +273,12 @@
       "publishers": [
         "Evil Landfall?"
       ],
-      "price": "¥ 33.00",
-      "price_en": "¥ 33.00",
+      "price": "¥ 20.46",
+      "price_en": "¥ 20.46",
       "release_date": "2024 年 4 月 1 日",
       "release_date_en": "1 Apr, 2024",
       "metacritic": null,
-      "recommendations": 73838,
+      "recommendations": 73864,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -318,18 +318,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 538
+      "ccu": 473
     },
     "reviews": {
-      "total_reviews": 165101,
-      "positive": 154678,
-      "negative": 10423,
+      "total_reviews": 165122,
+      "positive": 154685,
+      "negative": 10437,
       "positive_rate": 93.7,
-      "recent_reviews": 637,
-      "recent_positive_rate": 84.5
+      "recent_reviews": 634,
+      "recent_positive_rate": 83.9
     },
-    "ccu": 538,
-    "crawled_at": "2026-12-15T11:00:55.689171"
+    "ccu": 473,
+    "crawled_at": "2026-12-18T11:05:28.675870"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -398,7 +398,7 @@
       "recent_positive_rate": null
     },
     "ccu": 0,
-    "crawled_at": "2026-12-15T11:01:24.630826"
+    "crawled_at": "2026-12-18T11:06:07.573015"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -420,7 +420,7 @@
       "release_date": "2021 年 8 月 11 日",
       "release_date_en": "11 Aug, 2021",
       "metacritic": null,
-      "recommendations": 198182,
+      "recommendations": 198191,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -460,17 +460,17 @@
       ]
     },
     "steamspy": {
-      "ccu": 8293
+      "ccu": 8640
     },
     "reviews": {
-      "total_reviews": 345044,
-      "positive": 238779,
-      "negative": 106265,
+      "total_reviews": 345077,
+      "positive": 238793,
+      "negative": 106284,
       "positive_rate": 69.2,
-      "recent_reviews": 1084,
-      "recent_positive_rate": 72.4
+      "recent_reviews": 1068,
+      "recent_positive_rate": 72.6
     },
-    "ccu": 8293,
-    "crawled_at": "2026-12-15T11:01:46.009371"
+    "ccu": 8640,
+    "crawled_at": "2026-12-18T11:06:32.827897"
   }
 }
