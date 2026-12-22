@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-21T11:49:28.540048"
+    "crawled_at": "2026-12-22T14:34:18.037423"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-21T11:49:30.540332"
+    "crawled_at": "2026-12-22T14:34:20.318480"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Welcome back, Ghost Hunters. Fantastic work surviving Krampus and completing the Winter's Jest Community Goal! The Krampus Watch ID Card & Badge set is now available for all players who log in during "
     },
-    "crawled_at": "2026-12-21T11:49:32.604323"
+    "crawled_at": "2026-12-22T14:34:22.480803"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-21T11:49:34.575993"
+    "crawled_at": "2026-12-22T14:34:24.901952"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,7 +1256,7 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-21T11:49:36.650430"
+    "crawled_at": "2026-12-22T14:34:27.292435"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -1497,7 +1497,7 @@
       "contents": "Dear Players,The December 20th PT update will introduce a new client resource optimization technology. Once the update is complete, the game's overall storage footprint will be reduced by approximatel"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-21T11:49:38.787436"
+    "crawled_at": "2026-12-22T14:34:29.477958"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
     },
-    "crawled_at": "2026-12-21T11:49:40.758052"
+    "crawled_at": "2026-12-22T14:34:32.345095"
   }
 }
