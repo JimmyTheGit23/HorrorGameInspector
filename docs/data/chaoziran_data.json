@@ -137,7 +137,7 @@
     "taptap": {
       "app_id": 714123,
       "source": "taptap_webpage",
-      "fans_count": 13620710,
+      "fans_count": 13620729,
       "review_count": 48355,
       "score": "7.3",
       "description": "超自然行动组是一款搜打撤游戏，在 TapTap 查看游戏简介、版本资讯、玩家真实评分与社区评价，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，...",
@@ -384,7 +384,7 @@
             "title": "《低血糖》",
             "bvid": "BV1Z3p46FEKG",
             "url": "https://www.bilibili.com/video/BV1Z3p46FEKG",
-            "play": 5093622,
+            "play": 5093625,
             "like": 1462,
             "danmaku": 3,
             "author": "蛋仔-是暖冬啊",
@@ -410,7 +410,7 @@
             "title": "『666 居然是隐藏款』",
             "bvid": "BV1TtK96LEFv",
             "url": "https://www.bilibili.com/video/BV1TtK96LEFv",
-            "play": 3861769,
+            "play": 3861782,
             "like": 15982,
             "danmaku": 69,
             "author": "Gacha奈雪",
@@ -503,7 +503,7 @@
       },
       "app_store_rating": 4.3,
       "total_ratings": 4739,
-      "updated": "2026-12-22 14:32",
+      "updated": "2026-12-22 14:40",
       "name_en": "Tomb Busters"
     },
     "app_store_rankings": {
@@ -513,7 +513,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-22 14:31",
+        "updated": "2026-12-22 14:39",
         "name_en": "US"
       },
       "jp": {
@@ -522,7 +522,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-22 14:31",
+        "updated": "2026-12-22 14:39",
         "name_en": "Japan"
       },
       "kr": {
@@ -531,7 +531,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-22 14:31",
+        "updated": "2026-12-22 14:39",
         "name_en": "South Korea"
       },
       "tw": {
@@ -540,7 +540,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-22 14:31",
+        "updated": "2026-12-22 14:40",
         "name_en": "Taiwan, China"
       },
       "hk": {
@@ -549,7 +549,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-22 14:31",
+        "updated": "2026-12-22 14:40",
         "name_en": "Hong Kong, China"
       }
     },
@@ -561,7 +561,7 @@
         "free_games": 42,
         "grossing_overall": 68,
         "grossing_games": 33,
-        "updated": "2026-12-22 14:31",
+        "updated": "2026-12-22 14:40",
         "peak_grossing_games": 6,
         "peak_free_overall": null
       }
@@ -569,11 +569,11 @@
     "stock_price": {
       "code": "SZ002558",
       "name": "巨人网络",
-      "price": 18.93,
+      "price": 18.88,
       "prev_close": 18.93,
-      "change_pct": 0.0,
-      "change_amt": 0.0,
-      "updated": "2026-12-22 14:31",
+      "change_pct": -0.26,
+      "change_amt": -0.05,
+      "updated": "2026-12-22 14:39",
       "name_en": "Giant Network"
     },
     "new_content_tracker": [
@@ -605,9 +605,69 @@
         "tags_en": [
           "New Map"
         ]
+      },
+      {
+        "id": "角色重做",
+        "name": "角色重做",
+        "status": "announced",
+        "first_seen": "2026-12-22",
+        "launch_date": null,
+        "tags": [
+          "角色重做"
+        ],
+        "announcements": [
+          {
+            "title": "阿念重做登场！",
+            "date": "2026-12-22",
+            "source": "官网",
+            "url": "https://www.chaoziran.com/news/538",
+            "title_en": "阿念重做登场！",
+            "source_en": "Official Site",
+            "link_status": "valid"
+          }
+        ],
+        "player_reactions": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0
+        },
+        "name_en": "Character Rework",
+        "tags_en": [
+          "Character Rework"
+        ]
+      },
+      {
+        "id": "新怪物",
+        "name": "新怪物",
+        "status": "teased",
+        "first_seen": "2026-12-22",
+        "launch_date": null,
+        "tags": [
+          "新怪物"
+        ],
+        "announcements": [
+          {
+            "title": "新怪物【鸭子】实机展示，追上了命都给你哦",
+            "date": "2026-12-22",
+            "source": "官网",
+            "url": "https://www.chaoziran.com/news/535",
+            "title_en": "新怪物【鸭子】实机展示，追上了命都给你哦",
+            "source_en": "Official Site",
+            "link_status": "valid"
+          }
+        ],
+        "player_reactions": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0
+        },
+        "name_en": "New Monster",
+        "tags_en": [
+          "New Monster"
+        ]
       }
     ],
-    "crawled_at": "2026-12-22T14:32:00.652126",
+    "crawled_at": "2026-12-22T14:40:18.792175",
     "overseas": {
       "google_play": {
         "package_id": "com.game.tombbusters",
