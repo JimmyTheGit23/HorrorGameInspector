@@ -2,16 +2,32 @@
   "chaoziran": {
     "bwiki_updates": [
       {
-        "title": " (48,443 人评价)\r\n搜打撤,盗墓,恐怖",
+        "title": " (48,445 人评价)\r\n搜打撤,盗墓,恐怖",
         "source": "TapTap官方",
         "url": "https://www.taptap.cn/app/714123/topic?type=official",
         "link_status": "unknown",
         "category": "other",
         "content_tags": [],
         "priority": "low",
-        "title_en": "(48,443 reviews)\r\nSearch and rescue, tomb robbing, horror",
+        "title_en": "(48,445 人评价)\r\n搜打撤,盗墓,恐怖",
         "source_en": "TapTap Official",
         "content_tags_en": []
+      },
+      {
+        "title": "能不能出个关别人皮肤啊，对面哪吒一个闪避我直接卡活了",
+        "source": "TapTap官方",
+        "url": "https://www.taptap.cn/app/714123/topic?type=official",
+        "link_status": "unknown",
+        "category": "cosmetic",
+        "content_tags": [
+          "新皮肤"
+        ],
+        "priority": "medium",
+        "title_en": "能不能出个关别人皮肤啊，对面哪吒一个闪避我直接卡活了",
+        "source_en": "TapTap Official",
+        "content_tags_en": [
+          "New Skin"
+        ]
       },
       {
         "title": "一款英伦田园风时装要来啦！\n12月25日-30日之间的充值金额也都将计入本次活动中哦~",
@@ -23,7 +39,7 @@
           "新时装"
         ],
         "priority": "medium",
-        "title_en": "A British pastoral style fashion is coming!\nThe recharge amount between December 25th and 30th will also be included in this event~",
+        "title_en": "一款英伦田园风时装要来啦！\n12月25日-30日之间的充值金额也都将计入本次活动中哦~",
         "source_en": "TapTap Official",
         "content_tags_en": [
           "New Outfit"
@@ -39,7 +55,7 @@
           "新皮肤"
         ],
         "priority": "medium",
-        "title_en": "Guess Mia or Vivian. Whoever has skin recently will be excluded. It’s easy to guess.",
+        "title_en": "猜个米娅或薇薇安，谁最近出皮肤就排除，很好猜的",
         "source_en": "TapTap Official",
         "content_tags_en": [
           "New Skin"
@@ -53,7 +69,7 @@
         "category": "other",
         "content_tags": [],
         "priority": "low",
-        "title_en": "A Pharaoh mask worth 3 million coins that can summon monsters is here",
+        "title_en": "价值300万铲币，能召唤怪物的法老面具来啦",
         "source_en": "TapTap Official",
         "content_tags_en": []
       },
@@ -65,7 +81,7 @@
         "category": "other",
         "content_tags": [],
         "priority": "low",
-        "title_en": "Paper dolls are so cute. Grilled sausages, please help me find gold. I want to catch 80 of them.",
+        "title_en": "纸娃娃好可爱啊，烤肠你帮我摸金，我要抓80只",
         "source_en": "TapTap Official",
         "content_tags_en": []
       },
@@ -79,7 +95,7 @@
           "品牌联动"
         ],
         "priority": "low",
-        "title_en": "Details of museum gameplay revealed! How many secrets are hidden here...",
+        "title_en": "博物馆玩法细节爆料！这里隐藏着多少秘密..",
         "source_en": "TapTap Official",
         "content_tags_en": [
           "Brand Collab"
@@ -95,7 +111,7 @@
           "版本更新"
         ],
         "priority": "low",
-        "title_en": "People dancing behind the window, weird mummies and knights, magical wishing fountains and pharaoh statues, how many secrets does this place hide...\nLet’s explore together after the update on the evening of December 24th~",
+        "title_en": "窗后跳舞的人，诡异木乃伊与骑士，神奇的许愿池与法老雕像，这个地方到底还隐藏着多少秘密呢......\n12月24日晚更新后一起来探索吧~",
         "source_en": "TapTap Official",
         "content_tags_en": [
           "Version Update"
@@ -109,7 +125,7 @@
         "category": "other",
         "content_tags": [],
         "priority": "low",
-        "title_en": "People dancing behind the window, weird mummies and knights, magical wishing fountains and pharaoh statues, how many secrets does this place hide...\n...",
+        "title_en": "窗后跳舞的人，诡异木乃伊与骑士，神奇的许愿池与法老雕像，这个地方到底还隐藏着多少秘密呢......\n...",
         "source_en": "TapTap Official",
         "content_tags_en": []
       },
@@ -121,19 +137,7 @@
         "category": "other",
         "content_tags": [],
         "priority": "low",
-        "title_en": "The limited-edition recycling item [Civet Statue] worth 500,000 shovel coins and can be ridden has been revealed!",
-        "source_en": "TapTap Official",
-        "content_tags_en": []
-      },
-      {
-        "title": "告别耐久焦虑，战斗续航拉满中——",
-        "source": "TapTap官方",
-        "url": "https://www.taptap.cn/app/714123/topic?type=official",
-        "link_status": "unknown",
-        "category": "other",
-        "content_tags": [],
-        "priority": "low",
-        "title_en": "Say goodbye to endurance anxiety and maximize your battle endurance——",
+        "title_en": "价值五十万铲铲币，能骑的限定回收物【灵猫雕像】爆料！",
         "source_en": "TapTap Official",
         "content_tags_en": []
       }
@@ -141,14 +145,14 @@
     "taptap": {
       "app_id": 714123,
       "source": "taptap_webpage",
-      "fans_count": 13630402,
-      "review_count": 48443,
+      "fans_count": 13630487,
+      "review_count": 48445,
       "score": "7.3",
       "description": "超自然行动组是一款搜打撤游戏，在 TapTap 查看游戏简介、版本资讯、玩家真实评分与社区评价，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，...",
       "score_display": 7.3,
       "rating_value": 7.3,
       "source_en": "taptap_webpage",
-      "description_en": "Paranormal Action Team is a search and rescue game. Check out the game introduction, version information, real player ratings and community reviews on TapTap. It's a horror game when played by one person, an adventure game when played by two people, and a treasure hunt game when played by three people..."
+      "description_en": "超自然行动组是一款搜打撤游戏，在 TapTap 查看游戏简介、版本资讯、玩家真实评分与社区评价，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，..."
     },
     "official_news": [
       {
@@ -159,7 +163,7 @@
         "content_tags": [],
         "priority": "low",
         "link_status": "valid",
-        "title_en": "\"Supernatural Action Team\" has exceeded 10 million daily active users!",
+        "title_en": "《超自然行动组》日活跃用户突破一千万啦！",
         "source_en": "Official Site",
         "content_tags_en": []
       },
@@ -171,7 +175,7 @@
         "content_tags": [],
         "priority": "medium",
         "link_status": "valid",
-        "title_en": "[A Nian-Looking for Stars] Details of the game are displayed!",
+        "title_en": "【阿念-寻星记】局内细节展示！",
         "source_en": "Official Site",
         "content_tags_en": []
       },
@@ -185,7 +189,7 @@
         ],
         "priority": "medium",
         "link_status": "valid",
-        "title_en": "Red panda glow stick skin revealed~",
+        "title_en": "小熊猫荧光棒皮肤爆料~",
         "source_en": "Official Site",
         "content_tags_en": [
           "New Skin"
@@ -201,7 +205,7 @@
         ],
         "priority": "medium",
         "link_status": "valid",
-        "title_en": "Children's Day benefit broadcast!",
+        "title_en": "六一儿童节福利放送！",
         "source_en": "Official Site",
         "content_tags_en": [
           "Reward Event"
@@ -217,7 +221,7 @@
         ],
         "priority": "medium",
         "link_status": "valid",
-        "title_en": "Explosive Bow [Heartstrings Direction] skin revealed!",
+        "title_en": "爆炸弓【心弦所向】皮肤爆料！",
         "source_en": "Official Site",
         "content_tags_en": [
           "New Skin"
@@ -233,7 +237,7 @@
         ],
         "priority": "low",
         "link_status": "valid",
-        "title_en": "Updates delivered quickly! A new [cooling off period] is added to the dissolution of intimate relationships!",
+        "title_en": "版更速递！亲密关系解除新增【冷静期】！",
         "source_en": "Official Site",
         "content_tags_en": [
           "Version Update"
@@ -249,7 +253,7 @@
         ],
         "priority": "high",
         "link_status": "valid",
-        "title_en": "A Nian’s rework is here!",
+        "title_en": "阿念重做登场！",
         "source_en": "Official Site",
         "content_tags_en": [
           "Character Rework"
@@ -265,7 +269,7 @@
         ],
         "priority": "high",
         "link_status": "valid",
-        "title_en": "The new monster [Duck] is shown in action. If you catch up, you will be given life.",
+        "title_en": "新怪物【鸭子】实机展示，追上了命都给你哦",
         "source_en": "Official Site",
         "content_tags_en": [
           "New Monster"
@@ -275,12 +279,12 @@
     "community": {
       "taptap_forum": [
         {
-          "title": " (48,443 人评价)\r\n搜打撤,盗墓,恐怖",
+          "title": " (48,445 人评价)\r\n搜打撤,盗墓,恐怖",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "(48,443 reviews)\r\nSearch and rescue, tomb robbing, horror",
+          "title_en": "(48,445 人评价)\r\n搜打撤,盗墓,恐怖",
           "source_en": "TapTap Forum"
         },
         {
@@ -289,7 +293,7 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "positive",
-          "title_en": "[Edward-Ko Taiming] Linked-up free fashion news! Log in to get it after the update on the evening of August 20~",
+          "title_en": "【爱德华-高泰明】联动免费时装爆料！8月20日晚更新后登录就领~",
           "source_en": "TapTap Forum"
         },
         {
@@ -298,7 +302,7 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "The third episode of Supernatural Action Team",
+          "title_en": "超自然行动组 x 精灵梦叶罗丽第三弹也在路上，两位神秘员工即将与【冷漠罗丽】&【灵公主】签订耀世与典藏级契约，敬请期待啦~",
           "source_en": "TapTap Forum"
         },
         {
@@ -307,7 +311,7 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "The third episode of Supernatural Action Team",
+          "title_en": "超自然行动组 x 精灵梦叶罗丽第三弹也在路上，两位神秘员工即将与【冷漠罗丽】&【灵公主】签订耀世与典...",
           "source_en": "TapTap Forum"
         },
         {
@@ -316,7 +320,7 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "Voting for the Player of the Year Award is in progress! Come vote for your favorite TA",
+          "title_en": "年度大赏玩家奖项投票进行中！ 来为心仪的TA投票",
           "source_en": "TapTap Forum"
         },
         {
@@ -325,7 +329,7 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "[Lottery] Who can get the big result in this year’s gaming circle? Voting for the Grand Player Award is officially open!",
+          "title_en": "【抽奖】谁能拿到今年游戏圈大结果？大赏玩家奖投票正式开启！",
           "source_en": "TapTap Forum"
         },
         {
@@ -334,7 +338,7 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "It’s the end of the year again, and I’m busy writing summaries of work and life. It’s time for gamers to hand in their answers to the annual game!\nThis year, which game has made you unable to resist...",
+          "title_en": "又到年末，工作和生活忙着写总结，游戏玩家们也该交出自己的年度游戏答案了！\n这一年，哪款游戏让你忍不住...",
           "source_en": "TapTap Forum"
         },
         {
@@ -343,7 +347,7 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "Vote for your game of the year~ From December 18th to 27th, voting for the nine major player awards of the 26th Annual Awards is in progress!",
+          "title_en": "为你的年度游戏投票吧～12月18日-27日，26年大赏九大玩家奖项投票进行中！",
           "source_en": "TapTap Forum"
         },
         {
@@ -352,16 +356,16 @@
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "End time: 2026-12-31 12:38:00 Automatic lottery draw",
+          "title_en": "结束时间：2026-12-31 12:38:00 自动开奖",
           "source_en": "TapTap Forum"
         },
         {
-          "title": "卖号被跑了，且已经换绑怎么办[表情_豹哭]",
+          "title": "非常之美味啊，进门找到的第一个金棺出莲苞，还是双倍，昨天运气真的不错，说做圣诞的图鉴顺便鉴定鬼玺，然...",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "What should I do if my sales account has been taken away and my account has been changed [emoticon_leopard cry]",
+          "title_en": "非常之美味啊，进门找到的第一个金棺出莲苞，还是双倍，昨天运气真的不错，说做圣诞的图鉴顺便鉴定鬼玺，然...",
           "source_en": "TapTap Forum"
         }
       ],
@@ -382,20 +386,20 @@
             "duration": "1:27",
             "pic": "https://i2.hdslb.com/bfs/archive/ea07fe0b8e48607d072ec800412f85b811687c92.jpg",
             "pubdate": "2025-11-10",
-            "title_en": "The pumpkins invade, and the ghosts have their luck!"
+            "title_en": "南瓜入侵，幽魂大运来了！"
           },
           {
             "title": "《低血糖》",
             "bvid": "BV1Z3p46FEKG",
             "url": "https://www.bilibili.com/video/BV1Z3p46FEKG",
-            "play": 5095934,
+            "play": 5095944,
             "like": 1463,
             "danmaku": 3,
             "author": "蛋仔-是暖冬啊",
             "duration": "1:2",
             "pic": "https://i0.hdslb.com/bfs/archive/d89dd0fd2a88e87ff56f1ebd5391a908c1a4ffdd.jpg",
             "pubdate": "2026-10-09",
-            "title_en": "\"Hypoglycemia\""
+            "title_en": "《低血糖》"
           },
           {
             "title": "教会你们如何在超自然找到大佬",
@@ -408,20 +412,20 @@
             "duration": "5:45",
             "pic": "https://i2.hdslb.com/bfs/archive/d70e085a135fbe95fd9d6413a3cde6264ad72960.jpg",
             "pubdate": "2025-08-04",
-            "title_en": "Teach you how to find the boss in Supernatural"
+            "title_en": "教会你们如何在超自然找到大佬"
           },
           {
             "title": "『666 居然是隐藏款』",
             "bvid": "BV1TtK96LEFv",
             "url": "https://www.bilibili.com/video/BV1TtK96LEFv",
-            "play": 3870989,
+            "play": 3871027,
             "like": 16015,
             "danmaku": 69,
             "author": "Gacha奈雪",
             "duration": "1:0",
             "pic": "https://i2.hdslb.com/bfs/archive/2e5367c4638e16788370d7ec9b59489743a86da7.jpg",
             "pubdate": "2026-06-29",
-            "title_en": "\"666 is actually a hidden model\""
+            "title_en": "『666 居然是隐藏款』"
           },
           {
             "title": "超自然行动组怪物图鉴第六期「小熊猫」",
@@ -434,24 +438,24 @@
             "duration": "1:45",
             "pic": "https://i0.hdslb.com/bfs/archive/4ba15ff6746b6b7de0b85e932c041f18828ca30b.jpg",
             "pubdate": "2025-05-30",
-            "title_en": "Supernatural Action Team Monster Manual Issue 6 \"Red Panda\""
+            "title_en": "超自然行动组怪物图鉴第六期「小熊猫」"
           },
           {
             "title": "本来想卖掉大鹅、看到眼神心软了",
             "bvid": "BV1Wv6bBWEmn",
             "url": "https://www.bilibili.com/video/BV1Wv6bBWEmn",
-            "play": 3523715,
+            "play": 3523716,
             "like": 115681,
             "danmaku": 1705,
             "author": "虎熊寺",
             "duration": "1:24",
             "pic": "https://i0.hdslb.com/bfs/archive/85eb76c39837c40ba46fd54b2eaef7c07194ce6c.jpg",
             "pubdate": "2026-02-01",
-            "title_en": "I originally wanted to sell the big goose, but my heart softened when I saw the look in my eyes."
+            "title_en": "本来想卖掉大鹅、看到眼神心软了"
           }
         ],
         "source_en": "Bilibili",
-        "keyword_en": "paranormal action team"
+        "keyword_en": "超自然行动组"
       }
     },
     "tomb_busters": {
@@ -507,7 +511,7 @@
       },
       "app_store_rating": 4.3,
       "total_ratings": 4748,
-      "updated": "2026-12-25 09:13",
+      "updated": "2026-12-25 10:16",
       "name_en": "Tomb Busters"
     },
     "app_store_rankings": {
@@ -517,7 +521,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-25 09:12",
+        "updated": "2026-12-25 10:15",
         "name_en": "US"
       },
       "jp": {
@@ -526,7 +530,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-25 09:13",
+        "updated": "2026-12-25 10:15",
         "name_en": "Japan"
       },
       "kr": {
@@ -535,7 +539,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-25 09:13",
+        "updated": "2026-12-25 10:15",
         "name_en": "South Korea"
       },
       "tw": {
@@ -544,7 +548,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-25 09:13",
+        "updated": "2026-12-25 10:15",
         "name_en": "Taiwan, China"
       },
       "hk": {
@@ -553,7 +557,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-25 09:13",
+        "updated": "2026-12-25 10:15",
         "name_en": "Hong Kong, China"
       }
     },
@@ -565,94 +569,33 @@
         "free_games": 49,
         "grossing_overall": 85,
         "grossing_games": 46,
-        "updated": "2026-12-25 09:13",
-        "peak_grossing_games": 6,
+        "updated": "2026-12-25 10:15",
+        "peak_grossing_games": 27,
         "peak_free_overall": null
       }
     },
     "stock_price": {
       "code": "SZ002558",
       "name": "巨人网络",
-      "price": 19.27,
+      "price": 18.82,
       "prev_close": 19.27,
-      "change_pct": 0.0,
-      "change_amt": 0.0,
-      "updated": "2026-12-25 09:12",
+      "change_pct": -2.34,
+      "change_amt": -0.45,
+      "updated": "2026-12-25 10:15",
       "name_en": "Giant Network"
     },
-    "new_content_tracker": [
-      {
-        "id": "角色重做",
-        "name": "角色重做",
-        "status": "announced",
-        "first_seen": "2026-12-25",
-        "launch_date": null,
-        "tags": [
-          "角色重做"
-        ],
-        "announcements": [
-          {
-            "title": "阿念重做登场！",
-            "date": "2026-12-25",
-            "source": "官网",
-            "url": "https://www.chaoziran.com/news/538",
-            "title_en": "A Nian’s rework is here!",
-            "source_en": "Official Site",
-            "link_status": "valid"
-          }
-        ],
-        "player_reactions": {
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0
-        },
-        "name_en": "Character Rework",
-        "tags_en": [
-          "Character Rework"
-        ]
-      },
-      {
-        "id": "新怪物",
-        "name": "新怪物",
-        "status": "teased",
-        "first_seen": "2026-12-25",
-        "launch_date": null,
-        "tags": [
-          "新怪物"
-        ],
-        "announcements": [
-          {
-            "title": "新怪物【鸭子】实机展示，追上了命都给你哦",
-            "date": "2026-12-25",
-            "source": "官网",
-            "url": "https://www.chaoziran.com/news/535",
-            "title_en": "The new monster [Duck] is shown in action. If you catch up, you will be given life.",
-            "source_en": "Official Site",
-            "link_status": "valid"
-          }
-        ],
-        "player_reactions": {
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0
-        },
-        "name_en": "New Monster",
-        "tags_en": [
-          "New Monster"
-        ]
-      }
-    ],
-    "crawled_at": "2026-12-25T09:13:37.172154",
+    "new_content_tracker": [],
+    "crawled_at": "2026-12-25T10:16:07.261859",
     "overseas": {
       "google_play": {
         "package_id": "com.game.tombbusters",
         "source": "Google Play",
         "url": "https://play.google.com/store/apps/details?id=com.game.tombbusters",
-        "rating": 4.3,
-        "review_count": 1491,
+        "rating": 4.2,
+        "review_count": 1466,
         "description": "Hilarious Co-op Horror Extraction",
         "category": "FAMILY",
-        "crawled_at": "2026-12-22 14:33"
+        "crawled_at": "2026-12-25 10:16"
       },
       "google_play_reviews": [
         {
@@ -682,7 +625,7 @@
           "title": "okay VR horror games are no joke.",
           "video_id": "d7IZlnLTdww",
           "url": "https://www.youtube.com/watch?v=d7IZlnLTdww",
-          "views": "890,705 views",
+          "views": "893,171 views",
           "channel": "daukey",
           "published": "2y ago",
           "duration": "24:33"
@@ -691,7 +634,7 @@
           "title": "Tomb Busters - Nogla Won't Stay Away From Me!",
           "video_id": "EnuSSZ8nN4I",
           "url": "https://www.youtube.com/watch?v=EnuSSZ8nN4I",
-          "views": "521,717 views",
+          "views": "522,190 views",
           "channel": "VanossGaming",
           "published": "6mo ago",
           "duration": "27:18"
@@ -700,7 +643,7 @@
           "title": "Don't get caught! Steal the treasure from this dangerous place!【 Paranormal Squad 】",
           "video_id": "uf49EB_S4rc",
           "url": "https://www.youtube.com/watch?v=uf49EB_S4rc",
-          "views": "321,406 views",
+          "views": "322,693 views",
           "channel": "ちろぴの",
           "published": "5mo ago",
           "duration": "32:10"
@@ -709,7 +652,7 @@
           "title": "THIS MOBILE LETHAL-LIKE IS ACTUALLY HILARIOUS!!! | Tomb Busters (w/ Kyle & Squirrel)",
           "video_id": "O_JjLJQdGh0",
           "url": "https://www.youtube.com/watch?v=O_JjLJQdGh0",
-          "views": "439,899 views",
+          "views": "439,988 views",
           "channel": "CaRtOoNz",
           "published": "5mo ago",
           "duration": "1:26:18"
@@ -718,7 +661,7 @@
           "title": "Tomb Busters | Launch Gameplay Trailer",
           "video_id": "SozbL_ez72Y",
           "url": "https://www.youtube.com/watch?v=SozbL_ez72Y",
-          "views": "429,094 views",
+          "views": "429,136 views",
           "channel": "Tomb Busters",
           "published": "6mo ago",
           "duration": "0:56"
@@ -727,7 +670,7 @@
           "title": "Three Idiots VS Funniest New Horror Game",
           "video_id": "m6ENmCcWhBc",
           "url": "https://www.youtube.com/watch?v=m6ENmCcWhBc",
-          "views": "199,739 views",
+          "views": "200,173 views",
           "channel": "SeeReax",
           "published": "6mo ago",
           "duration": "43:39"
@@ -736,7 +679,7 @@
           "title": "Goofy Gang Explores SCARY TOMBS... (Tomb Busters)",
           "video_id": "l9WdUDC67bY",
           "url": "https://www.youtube.com/watch?v=l9WdUDC67bY",
-          "views": "200,068 views",
+          "views": "200,721 views",
           "channel": "Goofy Gang",
           "published": "6mo ago",
           "duration": "20:27"
@@ -745,7 +688,7 @@
           "title": "We Explored Cursed Tombs!",
           "video_id": "vJXmp4iKiD0",
           "url": "https://www.youtube.com/watch?v=vJXmp4iKiD0",
-          "views": "159,428 views",
+          "views": "159,795 views",
           "channel": "daukeytoo",
           "published": "6mo ago",
           "duration": "26:47"
@@ -754,7 +697,7 @@
           "title": "MARCEL KNOWS HIS FRIENDS TOO WELL!",
           "video_id": "QPOYv5LH884",
           "url": "https://www.youtube.com/watch?v=QPOYv5LH884",
-          "views": "226,818 views",
+          "views": "226,833 views",
           "channel": "Terroriser",
           "published": "6mo ago",
           "duration": "23:43"
@@ -763,7 +706,7 @@
           "title": "Three Idiots vs Monster Game",
           "video_id": "aLCnmer5Kcs",
           "url": "https://www.youtube.com/watch?v=aLCnmer5Kcs",
-          "views": "122,935 views",
+          "views": "123,074 views",
           "channel": "Rhymestyle",
           "published": "6mo ago",
           "duration": "24:34"
@@ -781,7 +724,7 @@
         "us": {
           "name": "美国",
           "rating": 4.57,
-          "rating_count": 1117,
+          "rating_count": 1119,
           "current_version": "1.34.29",
           "price": "Free",
           "genre": "Games"
@@ -789,15 +732,15 @@
         "jp": {
           "name": "日本",
           "rating": 4.44,
-          "rating_count": 3318,
+          "rating_count": 3324,
           "current_version": "1.34.29",
           "price": "無料",
           "genre": "Games"
         },
         "kr": {
           "name": "韩国",
-          "rating": 3.89,
-          "rating_count": 304,
+          "rating": 3.9,
+          "rating_count": 305,
           "current_version": "1.34.29",
           "price": "무료",
           "genre": "Games"
@@ -860,8 +803,8 @@
           "rating_count": 0
         }
       },
-      "crawled_at": "2026-12-22T14:33:59.061000",
-      "crawled_date": "2026-12-22"
+      "crawled_at": "2026-12-25T10:17:39.053822",
+      "crawled_date": "2026-12-25"
     }
   }
 }

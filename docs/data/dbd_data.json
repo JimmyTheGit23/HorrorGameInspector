@@ -1,10 +1,10 @@
 {
-  "snapshot_date": "2026-12-22T14:34:16+08:00",
+  "snapshot_date": "2026-12-25T10:17:55+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 28779,
+    "current_players": 32346,
     "positive_rate": 77.9,
-    "reviews_total": 962040,
+    "reviews_total": 962454,
     "recent_reviews": null,
     "recent_positive_rate": null,
     "price_label": "¥ 37.50",
@@ -14,6 +14,17 @@
     ]
   },
   "operations": [
+    {
+      "date": "2026-12-23",
+      "timestamp": 1797955528,
+      "title": "Art Wishes You a Very Bloody Holiday!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751948",
+      "author": "Omnia_BHVR",
+      "feed_label": "Community Announcements",
+      "feed_type": "官方",
+      "is_patch": false,
+      "contents": "Happiness isn't found under a tree; it's found hanging on a hook near a mime in a Santa costume. Celebrate the season of giving with a special holiday gift from your dear friend Art the Clown. Season'"
+    },
     {
       "date": "2026-12-15",
       "timestamp": 1797325200,
@@ -90,17 +101,6 @@
       "feed_type": "媒体",
       "is_patch": false,
       "contents": "<a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/1091500/charts/?utm_source=Steam&utm_medium=Steam&u"
-    },
-    {
-      "date": "2026-11-26",
-      "timestamp": 1795684145,
-      "title": "Фанаты Dead by Daylight раскритиковали редизайн Фэн Мин из-за того, что героиню сделали слишком красивой",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852984659",
-      "author": "",
-      "feed_label": "PlayGround.ru - официальная группа",
-      "feed_type": "媒体",
-      "is_patch": false,
-      "contents": "Обновленный образ популярной выжившей Фэн Мин, представленный студией Behaviour Interactive на выставке WePlay в Китае, вызвал волну возмущения в сообществе асимметричного хоррора Dead by Daylight. Вм"
     }
   ],
   "patches": [
@@ -164,7 +164,7 @@
     "name_en": "Dead by Daylight",
     "short_description": "10年恐惧相伴。10年的惊吓与刺激体验。10年的残暴献祭与惊险逃脱。 永久困于邪恶的幻境之中，即使死亡也无法逃脱，这是一场需要勇气和智慧的较量，四名意志坚定的逃生者在残忍对局中面对嗜血杀手。选择一方，进入多人非对称竞技游戏世界，获得最佳恐怖游戏体验。",
     "short_description_en": "10 years of horror. 10 years of jump scares and close calls. 10 years of brutal sacrifices and thrilling escapes. Trapped forever in a realm of eldritch evil where even death is not an escape, four determined Survivors face a bloodthirsty Killer in a vicious game of nerve and wits.",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
     "developers": [
       "Behaviour Interactive Inc."
     ],
@@ -184,13 +184,13 @@
     ]
   },
   "reviews": {
-    "total_reviews": 962040,
-    "positive": 749569,
-    "negative": 212471,
+    "total_reviews": 962454,
+    "positive": 749833,
+    "negative": 212621,
     "positive_rate": 77.9,
     "recent_reviews": null,
     "recent_positive_rate": null
   },
-  "ccu": 28779,
-  "crawled_at": "2026-12-22T14:34:16.861314"
+  "ccu": 32346,
+  "crawled_at": "2026-12-25T10:17:55.640204"
 }

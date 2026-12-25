@@ -19,7 +19,7 @@
       "release_date": "2025 年 2 月 26 日",
       "release_date_en": "26 Feb, 2025",
       "metacritic": null,
-      "recommendations": 361306,
+      "recommendations": 361611,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -69,18 +69,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 12213
+      "ccu": 9477
     },
     "reviews": {
-      "total_reviews": 450431,
-      "positive": 432363,
-      "negative": 18068,
+      "total_reviews": 450814,
+      "positive": 432720,
+      "negative": 18094,
       "positive_rate": 96.0,
-      "recent_reviews": 9649,
-      "recent_positive_rate": 96.6
+      "recent_reviews": 7292,
+      "recent_positive_rate": 95.7
     },
-    "ccu": 12213,
-    "crawled_at": "2026-12-22T14:29:11.219877"
+    "ccu": 9477,
+    "crawled_at": "2026-12-25T10:13:22.387403"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -102,7 +102,7 @@
       "release_date": "2023 年 10 月 23 日",
       "release_date_en": "23 Oct, 2023",
       "metacritic": null,
-      "recommendations": 412698,
+      "recommendations": 412738,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -142,18 +142,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 3220
+      "ccu": 2270
     },
     "reviews": {
-      "total_reviews": 512565,
-      "positive": 496776,
-      "negative": 15789,
+      "total_reviews": 512610,
+      "positive": 496811,
+      "negative": 15799,
       "positive_rate": 96.9,
-      "recent_reviews": 910,
-      "recent_positive_rate": 91.9
+      "recent_reviews": 887,
+      "recent_positive_rate": 91.8
     },
-    "ccu": 3220,
-    "crawled_at": "2026-12-22T14:29:31.924589"
+    "ccu": 2270,
+    "crawled_at": "2026-12-25T10:13:43.258705"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -163,7 +163,7 @@
       "type": "game",
       "short_description": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
       "short_description_en": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/9f617245bf09c19f65607dcba43c7805f636c223/header_alt_assets_16.jpg?t=1797955639",
       "developers": [
         "Kinetic Games"
       ],
@@ -175,7 +175,7 @@
       "release_date": "2020 年 9 月 18 日",
       "release_date_en": "18 Sep, 2020",
       "metacritic": null,
-      "recommendations": 690134,
+      "recommendations": 690273,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -241,18 +241,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 7096
+      "ccu": 6664
     },
     "reviews": {
-      "total_reviews": 847476,
-      "positive": 799403,
-      "negative": 48073,
+      "total_reviews": 847648,
+      "positive": 799557,
+      "negative": 48091,
       "positive_rate": 94.3,
-      "recent_reviews": 3571,
-      "recent_positive_rate": 92.8
+      "recent_reviews": 3025,
+      "recent_positive_rate": 91.3
     },
-    "ccu": 7096,
-    "crawled_at": "2026-12-22T14:29:53.634064"
+    "ccu": 6664,
+    "crawled_at": "2026-12-25T10:14:03.981617"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -278,7 +278,7 @@
       "release_date": "2024 年 4 月 1 日",
       "release_date_en": "1 Apr, 2024",
       "metacritic": null,
-      "recommendations": 73928,
+      "recommendations": 73949,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -318,18 +318,18 @@
       ]
     },
     "steamspy": {
-      "ccu": 542
+      "ccu": 382
     },
     "reviews": {
-      "total_reviews": 165184,
-      "positive": 154739,
-      "negative": 10445,
+      "total_reviews": 165214,
+      "positive": 154757,
+      "negative": 10457,
       "positive_rate": 93.7,
-      "recent_reviews": 651,
-      "recent_positive_rate": 84.9
+      "recent_reviews": 592,
+      "recent_positive_rate": 83.3
     },
-    "ccu": 542,
-    "crawled_at": "2026-12-22T14:30:14.624486"
+    "ccu": 382,
+    "crawled_at": "2026-12-25T10:14:24.739579"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -398,7 +398,7 @@
       "recent_positive_rate": null
     },
     "ccu": 0,
-    "crawled_at": "2026-12-22T14:30:41.180155"
+    "crawled_at": "2026-12-25T10:14:51.332553"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -420,7 +420,7 @@
       "release_date": "2021 年 8 月 11 日",
       "release_date_en": "11 Aug, 2021",
       "metacritic": null,
-      "recommendations": 198204,
+      "recommendations": 198201,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -460,17 +460,17 @@
       ]
     },
     "steamspy": {
-      "ccu": 27409
+      "ccu": 10004
     },
     "reviews": {
-      "total_reviews": 345130,
-      "positive": 238822,
-      "negative": 106308,
+      "total_reviews": 345167,
+      "positive": 238844,
+      "negative": 106323,
       "positive_rate": 69.2,
-      "recent_reviews": 1057,
-      "recent_positive_rate": 72.0
+      "recent_reviews": 872,
+      "recent_positive_rate": 68.3
     },
-    "ccu": 27409,
-    "crawled_at": "2026-12-22T14:31:02.768788"
+    "ccu": 10004,
+    "crawled_at": "2026-12-25T10:15:12.605607"
   }
 }

@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-22T14:34:18.037423"
+    "crawled_at": "2026-12-25T10:17:56.600753"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-22T14:34:20.318480"
+    "crawled_at": "2026-12-25T10:17:58.573752"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Welcome back, Ghost Hunters. Fantastic work surviving Krampus and completing the Winter's Jest Community Goal! The Krampus Watch ID Card & Badge set is now available for all players who log in during "
     },
-    "crawled_at": "2026-12-22T14:34:22.480803"
+    "crawled_at": "2026-12-25T10:18:01.616051"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-22T14:34:24.901952"
+    "crawled_at": "2026-12-25T10:18:03.587643"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,12 +1256,23 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-22T14:34:27.292435"
+    "crawled_at": "2026-12-25T10:18:05.477420"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
     "all": [
       {
+        "date": "2026-12-22",
+        "datetime": "2026-12-22T20:08:30",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 20th",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751162",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      },
+      {
         "date": "2026-12-21",
         "datetime": "2026-12-21T11:01:18",
         "title": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
@@ -1359,22 +1370,22 @@
         "is_patch": false,
         "is_official": false,
         "contents": "19 ноября NARAKA: BLADEPOINT получила крупное обновление с несколькими временными событиями, изменениями баланса и расширением игрового контента. Главной новинкой стала «Полярная экспедиция» — совмест"
-      },
-      {
-        "date": "2026-11-18",
-        "datetime": "2026-11-18T21:35:43",
-        "title": "NARAKA: BLADEPOINT Update – November 19th, 2026",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110424239",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,The servers of NARAKA: BLADEPOINT will be suspended for maintenance from Nov. 18th, 2026 23:00 (UTC) to Nov. 19th, 2026 04:00 (UTC). We suggest you log out in advance and enter the game a"
       }
     ],
     "patches": [],
     "announcements": [
       {
+        "date": "2026-12-22",
+        "datetime": "2026-12-22T20:08:30",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 20th",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751162",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      },
+      {
         "date": "2026-12-21",
         "datetime": "2026-12-21T11:01:18",
         "title": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
@@ -1472,36 +1483,36 @@
         "is_patch": false,
         "is_official": false,
         "contents": "19 ноября NARAKA: BLADEPOINT получила крупное обновление с несколькими временными событиями, изменениями баланса и расширением игрового контента. Главной новинкой стала «Полярная экспедиция» — совмест"
-      },
-      {
-        "date": "2026-11-18",
-        "datetime": "2026-11-18T21:35:43",
-        "title": "NARAKA: BLADEPOINT Update – November 19th, 2026",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110424239",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,The servers of NARAKA: BLADEPOINT will be suspended for maintenance from Nov. 18th, 2026 23:00 (UTC) to Nov. 19th, 2026 04:00 (UTC). We suggest you log out in advance and enter the game a"
       }
     ],
     "latest": {
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T11:01:18",
-      "title": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746098",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T20:08:30",
+      "title": "NARAKA: BLADEPOINT Banned Players List December 20th",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751162",
       "author": "Yeeeeee",
       "feed_label": "Community Announcements",
       "is_patch": false,
       "is_official": true,
-      "contents": "Dear Players,The December 20th PT update will introduce a new client resource optimization technology. Once the update is complete, the game's overall storage footprint will be reduced by approximatel"
+      "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-22T14:34:29.477958"
+    "crawled_at": "2026-12-25T10:18:07.493664"
   },
   "Dead by Daylight": {
     "appid": 381210,
     "all": [
+      {
+        "date": "2026-12-23",
+        "datetime": "2026-12-23T00:05:28",
+        "title": "Art Wishes You a Very Bloody Holiday!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751948",
+        "author": "Omnia_BHVR",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Happiness isn't found under a tree; it's found hanging on a hook near a mime in a Santa costume. Celebrate the season of giving with a special holiday gift from your dear friend Art the Clown. Season'"
+      },
       {
         "date": "2026-12-17",
         "datetime": "2026-12-17T23:02:46",
@@ -1600,17 +1611,6 @@
         "is_patch": false,
         "is_official": false,
         "contents": "<a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/1091500/charts/?utm_source=Steam&utm_medium=Steam&u"
-      },
-      {
-        "date": "2026-11-26",
-        "datetime": "2026-11-26T17:09:05",
-        "title": "Фанаты Dead by Daylight раскритиковали редизайн Фэн Мин из-за того, что героиню сделали слишком красивой",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852984659",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Обновленный образ популярной выжившей Фэн Мин, представленный студией Behaviour Interactive на выставке WePlay в Китае, вызвал волну возмущения в сообществе асимметричного хоррора Dead by Daylight. Вм"
       }
     ],
     "patches": [
@@ -1639,6 +1639,17 @@
     ],
     "announcements": [
       {
+        "date": "2026-12-23",
+        "datetime": "2026-12-23T00:05:28",
+        "title": "Art Wishes You a Very Bloody Holiday!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751948",
+        "author": "Omnia_BHVR",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Happiness isn't found under a tree; it's found hanging on a hook near a mime in a Santa costume. Celebrate the season of giving with a special holiday gift from your dear friend Art the Clown. Season'"
+      },
+      {
         "date": "2026-12-15",
         "datetime": "2026-12-15T17:00:00",
         "title": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
@@ -1714,29 +1725,18 @@
         "is_patch": false,
         "is_official": false,
         "contents": "<a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/1091500/charts/?utm_source=Steam&utm_medium=Steam&u"
-      },
-      {
-        "date": "2026-11-26",
-        "datetime": "2026-11-26T17:09:05",
-        "title": "Фанаты Dead by Daylight раскритиковали редизайн Фэн Мин из-за того, что героиню сделали слишком красивой",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852984659",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Обновленный образ популярной выжившей Фэн Мин, представленный студией Behaviour Interactive на выставке WePlay в Китае, вызвал волну возмущения в сообществе асимметричного хоррора Dead by Daylight. Вм"
       }
     ],
     "latest": {
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T23:02:46",
-      "title": "Live Balance Update | December 17, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
-      "author": "Goblin_BHVR",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T00:05:28",
+      "title": "Art Wishes You a Very Bloody Holiday!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751948",
+      "author": "Omnia_BHVR",
       "feed_label": "Community Announcements",
-      "is_patch": true,
+      "is_patch": false,
       "is_official": true,
-      "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
+      "contents": "Happiness isn't found under a tree; it's found hanging on a hook near a mime in a Santa costume. Celebrate the season of giving with a special holiday gift from your dear friend Art the Clown. Season'"
     },
     "latest_patch": {
       "date": "2026-12-17",
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
     },
-    "crawled_at": "2026-12-22T14:34:32.345095"
+    "crawled_at": "2026-12-25T10:18:09.446835"
   }
 }
