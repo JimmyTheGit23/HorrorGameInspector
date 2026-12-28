@@ -2,14 +2,14 @@
   "chaoziran": {
     "bwiki_updates": [
       {
-        "title": " (48,655 人评价)\r\n搜打撤,盗墓,恐怖",
+        "title": " (48,748 人评价)\r\n搜打撤,盗墓,恐怖",
         "source": "TapTap官方",
         "url": "https://www.taptap.cn/app/714123/topic?type=official",
         "link_status": "unknown",
         "category": "other",
         "content_tags": [],
         "priority": "low",
-        "title_en": "(48,655 reviews)\r\nSearch and rescue, tomb robbing, horror",
+        "title_en": "(48,748 reviews)\r\nSearch and rescue, tomb robbing, horror",
         "source_en": "TapTap Official",
         "content_tags_en": []
       },
@@ -54,6 +54,18 @@
         "content_tags_en": []
       },
       {
+        "title": "不知道为什么听到他说话就一肚子火，这么重鼻音是感冒了吗？还是被打了？你夹个锤子呢，会不会好好说话？",
+        "source": "TapTap官方",
+        "url": "https://www.taptap.cn/app/714123/topic?type=official",
+        "link_status": "unknown",
+        "category": "other",
+        "content_tags": [],
+        "priority": "low",
+        "title_en": "I don’t know why I get angry when I hear him speak. Is it because he has a cold when he sounds so nasal? Or was he beaten? You have a hammer in your hand. Can you talk nicely?",
+        "source_en": "TapTap Official",
+        "content_tags_en": []
+      },
+      {
         "title": "——请注意，博物馆在闭馆之后无法为您提供任何庇护。",
         "source": "TapTap官方",
         "url": "https://www.taptap.cn/app/714123/topic?type=official",
@@ -68,18 +80,6 @@
         "content_tags_en": [
           "Brand Collab"
         ]
-      },
-      {
-        "title": "爱丽丝这么可爱，你是怎么忍心伤害她的？",
-        "source": "TapTap官方",
-        "url": "https://www.taptap.cn/app/714123/topic?type=official",
-        "link_status": "unknown",
-        "category": "other",
-        "content_tags": [],
-        "priority": "low",
-        "title_en": "Alice is so cute, how could you bear to hurt her?",
-        "source_en": "TapTap Official",
-        "content_tags_en": []
       },
       {
         "title": "元旦福利放送！耀世烟花舞登录免费领啦~",
@@ -110,6 +110,18 @@
         "content_tags_en": []
       },
       {
+        "title": "累计发布 10 条有帮助的 PC 游戏评价",
+        "source": "TapTap官方",
+        "url": "https://www.taptap.cn/app/714123/topic?type=official",
+        "link_status": "unknown",
+        "category": "other",
+        "content_tags": [],
+        "priority": "low",
+        "title_en": "Posted a total of 10 helpful PC game reviews",
+        "source_en": "TapTap Official",
+        "content_tags_en": []
+      },
+      {
         "title": "超自然行动组 x 上海反诈中心特别栏目放送！",
         "source": "TapTap官方",
         "url": "https://www.taptap.cn/app/714123/topic?type=official",
@@ -120,25 +132,13 @@
         "title_en": "Supernatural Action Team x Shanghai Anti-Fraud Center Special Column!",
         "source_en": "TapTap Official",
         "content_tags_en": []
-      },
-      {
-        "title": "工友们一定擦亮眼睛，不要相信任何冒充官方的骗子呀...",
-        "source": "TapTap官方",
-        "url": "https://www.taptap.cn/app/714123/topic?type=official",
-        "link_status": "unknown",
-        "category": "other",
-        "content_tags": [],
-        "priority": "low",
-        "title_en": "Workers must keep their eyes open and do not believe any liar pretending to be an official...",
-        "source_en": "TapTap Official",
-        "content_tags_en": []
       }
     ],
     "taptap": {
       "app_id": 714123,
       "source": "taptap_webpage",
-      "fans_count": 13650946,
-      "review_count": 48655,
+      "fans_count": 13659806,
+      "review_count": 48748,
       "score": "7.3",
       "description": "超自然行动组是一款搜打撤游戏，在 TapTap 查看游戏简介、版本资讯、玩家真实评分与社区评价，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，...",
       "score_display": 7.3,
@@ -271,12 +271,12 @@
     "community": {
       "taptap_forum": [
         {
-          "title": " (48,655 人评价)\r\n搜打撤,盗墓,恐怖",
+          "title": " (48,748 人评价)\r\n搜打撤,盗墓,恐怖",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "(48,655 reviews)\r\nSearch and rescue, tomb robbing, horror",
+          "title_en": "(48,748 reviews)\r\nSearch and rescue, tomb robbing, horror",
           "source_en": "TapTap Forum"
         },
         {
@@ -325,39 +325,39 @@
           "source_en": "TapTap Forum"
         },
         {
-          "title": "元旦福利放送！耀世烟花舞登录免费领啦~",
+          "title": "基本兔吃大头 最少55分 卡绿白 最好在线时间下午-凌晨 需要你会卡音响镜子 会用琵琶打蛇妖回体 婉拒萌新 只kv不加游戏好友",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
-          "sentiment": "positive",
-          "title_en": "New Year’s Day benefit broadcast! Log in to get Yaoshi Fireworks Dance for free~",
+          "sentiment": "negative",
+          "title_en": "Basic rabbit eating big head, at least 55 points, green and white card, best online time in the afternoon-early morning, you need to be able to freeze the audio mirror, use the pipa to beat the snake demon back to the body, politely reject the newbie, only kv, no game friends",
           "source_en": "TapTap Forum"
         },
         {
-          "title": "这么有年味的舞蹈不来品鉴一下吗！！！",
+          "title": "基本兔吃大头 最少55分 卡绿白 最好在线时间下午-凌晨 需要你会卡音响镜子 会用琵琶打蛇妖回体 婉...",
+          "source": "TapTap论坛",
+          "url": "https://www.taptap.cn/app/714123/topic",
+          "link_status": "unknown",
+          "sentiment": "negative",
+          "title_en": "Basic rabbit eats the big head, at least 55 points, green and white card, best online time in the afternoon to early morning, you need to be able to play the audio mirror, and use the pipa to beat the snake demon back to the body...",
+          "source_en": "TapTap Forum"
+        },
+        {
+          "title": "今日的口令是：和气生财 红红火火 步步高升",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "Why don’t you come and taste such a traditional dance? ! !",
+          "title_en": "Today’s password is: harmony brings wealth, prosperity and prosperity step by step.",
           "source_en": "TapTap Forum"
         },
         {
-          "title": "找四队靠山\n想当独生兔（os：最好给我宠成娇兔子），可以绑关系，不忘本不挑食，脾气好，输了不怪你，不...",
+          "title": "IQ上面自带的外设功能和IQ闪电手柄2能用吗",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "Find four teams of backers\nIf you want to be an only child (os: It’s better to pamper me like a cute rabbit), you can tie up relationships, don’t forget your roots and aren’t picky about food, have a good temper, don’t blame you if you lose, don’t...",
-          "source_en": "TapTap Forum"
-        },
-        {
-          "title": "价值五十万铲铲币，能骑的限定回收物【灵猫雕像】爆料！",
-          "source": "TapTap论坛",
-          "url": "https://www.taptap.cn/app/714123/topic",
-          "link_status": "unknown",
-          "sentiment": "neutral",
-          "title_en": "The limited-edition recycling item [Civet Statue] worth 500,000 shovel coins and can be ridden has been revealed!",
+          "title_en": "Can I use the built-in peripheral functions on IQ and IQ Lightning Controller 2?",
           "source_en": "TapTap Forum"
         }
       ],
@@ -371,7 +371,7 @@
             "title": "南瓜入侵，幽魂大运来了！",
             "bvid": "BV1xCkfBjENz",
             "url": "https://www.bilibili.com/video/BV1xCkfBjENz",
-            "play": 5803871,
+            "play": 5803901,
             "like": 34810,
             "danmaku": 198,
             "author": "張某人ZSS",
@@ -384,8 +384,8 @@
             "title": "《低血糖》",
             "bvid": "BV1Z3p46FEKG",
             "url": "https://www.bilibili.com/video/BV1Z3p46FEKG",
-            "play": 5097715,
-            "like": 1463,
+            "play": 5098564,
+            "like": 1464,
             "danmaku": 3,
             "author": "蛋仔-是暖冬啊",
             "duration": "1:2",
@@ -397,8 +397,8 @@
             "title": "教会你们如何在超自然找到大佬",
             "bvid": "BV1d2tGz2E3Z",
             "url": "https://www.bilibili.com/video/BV1d2tGz2E3Z",
-            "play": 4750306,
-            "like": 32291,
+            "play": 4750401,
+            "like": 32295,
             "danmaku": 427,
             "author": "中二的小溢",
             "duration": "5:45",
@@ -410,7 +410,7 @@
             "title": "『666 居然是隐藏款』",
             "bvid": "BV1TtK96LEFv",
             "url": "https://www.bilibili.com/video/BV1TtK96LEFv",
-            "play": 3882046,
+            "play": 3882464,
             "like": 16055,
             "danmaku": 69,
             "author": "Gacha奈雪",
@@ -423,7 +423,7 @@
             "title": "超自然行动组怪物图鉴第六期「小熊猫」",
             "bvid": "BV1QCjiz2Evq",
             "url": "https://www.bilibili.com/video/BV1QCjiz2Evq",
-            "play": 3765800,
+            "play": 3765944,
             "like": 16968,
             "danmaku": 236,
             "author": "就是黄大毛",
@@ -436,7 +436,7 @@
             "title": "本来想卖掉大鹅、看到眼神心软了",
             "bvid": "BV1Wv6bBWEmn",
             "url": "https://www.bilibili.com/video/BV1Wv6bBWEmn",
-            "play": 3523808,
+            "play": 3523867,
             "like": 115681,
             "danmaku": 1705,
             "author": "虎熊寺",
@@ -482,7 +482,7 @@
         "kr": {
           "name": "韩国",
           "rating": 3.9,
-          "rating_count": 305,
+          "rating_count": 306,
           "current_version": "1.34.29",
           "price": "무료",
           "genre": "Games",
@@ -502,8 +502,8 @@
         }
       },
       "app_store_rating": 4.3,
-      "total_ratings": 4757,
-      "updated": "2026-12-27 09:20",
+      "total_ratings": 4758,
+      "updated": "2026-12-28 09:09",
       "name_en": "Tomb Busters"
     },
     "app_store_rankings": {
@@ -513,7 +513,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-27 09:19",
+        "updated": "2026-12-28 09:09",
         "name_en": "US"
       },
       "jp": {
@@ -522,7 +522,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-27 09:19",
+        "updated": "2026-12-28 09:09",
         "name_en": "Japan"
       },
       "kr": {
@@ -531,7 +531,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-27 09:19",
+        "updated": "2026-12-28 09:09",
         "name_en": "South Korea"
       },
       "tw": {
@@ -540,7 +540,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-27 09:20",
+        "updated": "2026-12-28 09:09",
         "name_en": "Taiwan, China"
       },
       "hk": {
@@ -549,7 +549,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-27 09:20",
+        "updated": "2026-12-28 09:09",
         "name_en": "Hong Kong, China"
       }
     },
@@ -559,9 +559,9 @@
         "name_en": "China",
         "free_overall": null,
         "free_games": 37,
-        "grossing_overall": 70,
-        "grossing_games": 36,
-        "updated": "2026-12-27 09:20",
+        "grossing_overall": 71,
+        "grossing_games": 38,
+        "updated": "2026-12-28 09:09",
         "peak_grossing_games": 6,
         "peak_free_overall": null
       }
@@ -573,7 +573,7 @@
       "prev_close": 19.27,
       "change_pct": -2.44,
       "change_amt": -0.47,
-      "updated": "2026-12-27 09:19",
+      "updated": "2026-12-28 09:08",
       "name_en": "Giant Network"
     },
     "new_content_tracker": [
@@ -581,7 +581,7 @@
         "id": "角色重做",
         "name": "角色重做",
         "status": "announced",
-        "first_seen": "2026-12-27",
+        "first_seen": "2026-12-28",
         "launch_date": null,
         "tags": [
           "角色重做"
@@ -589,7 +589,7 @@
         "announcements": [
           {
             "title": "阿念重做登场！",
-            "date": "2026-12-27",
+            "date": "2026-12-28",
             "source": "官网",
             "url": "https://www.chaoziran.com/news/538",
             "title_en": "A Nian’s rework is here!",
@@ -611,7 +611,7 @@
         "id": "新怪物",
         "name": "新怪物",
         "status": "teased",
-        "first_seen": "2026-12-27",
+        "first_seen": "2026-12-28",
         "launch_date": null,
         "tags": [
           "新怪物"
@@ -619,7 +619,7 @@
         "announcements": [
           {
             "title": "新怪物【鸭子】实机展示，追上了命都给你哦",
-            "date": "2026-12-27",
+            "date": "2026-12-28",
             "source": "官网",
             "url": "https://www.chaoziran.com/news/535",
             "title_en": "The new monster [Duck] is shown in action. If you catch up, you will be given life.",
@@ -638,7 +638,7 @@
         ]
       }
     ],
-    "crawled_at": "2026-12-27T09:20:19.314960",
+    "crawled_at": "2026-12-28T09:09:33.259775",
     "overseas": {
       "google_play": {
         "package_id": "com.game.tombbusters",
