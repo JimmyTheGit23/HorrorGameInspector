@@ -2,14 +2,14 @@
   "chaoziran": {
     "bwiki_updates": [
       {
-        "title": " (48,748 人评价)\r\n搜打撤,盗墓,恐怖",
+        "title": " (48,749 人评价)\r\n搜打撤,盗墓,恐怖",
         "source": "TapTap官方",
         "url": "https://www.taptap.cn/app/714123/topic?type=official",
         "link_status": "unknown",
         "category": "other",
         "content_tags": [],
         "priority": "low",
-        "title_en": "(48,748 reviews)\r\nSearch and rescue, tomb robbing, horror",
+        "title_en": "(48,749 reviews)\r\nSearch and rescue, tomb robbing, horror",
         "source_en": "TapTap Official",
         "content_tags_en": []
       },
@@ -137,8 +137,8 @@
     "taptap": {
       "app_id": 714123,
       "source": "taptap_webpage",
-      "fans_count": 13659806,
-      "review_count": 48748,
+      "fans_count": 13659855,
+      "review_count": 48749,
       "score": "7.3",
       "description": "超自然行动组是一款搜打撤游戏，在 TapTap 查看游戏简介、版本资讯、玩家真实评分与社区评价，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，...",
       "score_display": 7.3,
@@ -271,12 +271,12 @@
     "community": {
       "taptap_forum": [
         {
-          "title": " (48,748 人评价)\r\n搜打撤,盗墓,恐怖",
+          "title": " (48,749 人评价)\r\n搜打撤,盗墓,恐怖",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "(48,748 reviews)\r\nSearch and rescue, tomb robbing, horror",
+          "title_en": "(48,749 reviews)\r\nSearch and rescue, tomb robbing, horror",
           "source_en": "TapTap Forum"
         },
         {
@@ -384,7 +384,7 @@
             "title": "《低血糖》",
             "bvid": "BV1Z3p46FEKG",
             "url": "https://www.bilibili.com/video/BV1Z3p46FEKG",
-            "play": 5098564,
+            "play": 5098569,
             "like": 1464,
             "danmaku": 3,
             "author": "蛋仔-是暖冬啊",
@@ -410,7 +410,7 @@
             "title": "『666 居然是隐藏款』",
             "bvid": "BV1TtK96LEFv",
             "url": "https://www.bilibili.com/video/BV1TtK96LEFv",
-            "play": 3882464,
+            "play": 3882465,
             "like": 16055,
             "danmaku": 69,
             "author": "Gacha奈雪",
@@ -423,7 +423,7 @@
             "title": "超自然行动组怪物图鉴第六期「小熊猫」",
             "bvid": "BV1QCjiz2Evq",
             "url": "https://www.bilibili.com/video/BV1QCjiz2Evq",
-            "play": 3765944,
+            "play": 3765945,
             "like": 16968,
             "danmaku": 236,
             "author": "就是黄大毛",
@@ -436,7 +436,7 @@
             "title": "本来想卖掉大鹅、看到眼神心软了",
             "bvid": "BV1Wv6bBWEmn",
             "url": "https://www.bilibili.com/video/BV1Wv6bBWEmn",
-            "play": 3523867,
+            "play": 3523872,
             "like": 115681,
             "danmaku": 1705,
             "author": "虎熊寺",
@@ -463,8 +463,8 @@
       "regions_data": {
         "us": {
           "name": "美国",
-          "rating": 4.56,
-          "rating_count": 1123,
+          "rating": 4.57,
+          "rating_count": 1128,
           "current_version": "1.34.29",
           "price": "Free",
           "genre": "Games",
@@ -473,7 +473,7 @@
         "jp": {
           "name": "日本",
           "rating": 4.44,
-          "rating_count": 3329,
+          "rating_count": 3331,
           "current_version": "1.34.29",
           "price": "無料",
           "genre": "Games",
@@ -502,8 +502,8 @@
         }
       },
       "app_store_rating": 4.3,
-      "total_ratings": 4758,
-      "updated": "2026-12-28 09:09",
+      "total_ratings": 4765,
+      "updated": "2026-12-28 10:10",
       "name_en": "Tomb Busters"
     },
     "app_store_rankings": {
@@ -513,7 +513,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-28 09:09",
+        "updated": "2026-12-28 10:09",
         "name_en": "US"
       },
       "jp": {
@@ -522,7 +522,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-28 09:09",
+        "updated": "2026-12-28 10:09",
         "name_en": "Japan"
       },
       "kr": {
@@ -531,7 +531,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-28 09:09",
+        "updated": "2026-12-28 10:09",
         "name_en": "South Korea"
       },
       "tw": {
@@ -540,7 +540,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-28 09:09",
+        "updated": "2026-12-28 10:09",
         "name_en": "Taiwan, China"
       },
       "hk": {
@@ -549,7 +549,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-28 09:09",
+        "updated": "2026-12-28 10:09",
         "name_en": "Hong Kong, China"
       }
     },
@@ -559,21 +559,21 @@
         "name_en": "China",
         "free_overall": null,
         "free_games": 37,
-        "grossing_overall": 71,
-        "grossing_games": 38,
-        "updated": "2026-12-28 09:09",
-        "peak_grossing_games": 6,
+        "grossing_overall": 73,
+        "grossing_games": 40,
+        "updated": "2026-12-28 10:09",
+        "peak_grossing_games": 27,
         "peak_free_overall": null
       }
     },
     "stock_price": {
       "code": "SZ002558",
       "name": "巨人网络",
-      "price": 18.8,
-      "prev_close": 19.27,
-      "change_pct": -2.44,
-      "change_amt": -0.47,
-      "updated": "2026-12-28 09:08",
+      "price": 18.68,
+      "prev_close": 18.8,
+      "change_pct": -0.64,
+      "change_amt": -0.12,
+      "updated": "2026-12-28 10:09",
       "name_en": "Giant Network"
     },
     "new_content_tracker": [
@@ -638,17 +638,17 @@
         ]
       }
     ],
-    "crawled_at": "2026-12-28T09:09:33.259775",
+    "crawled_at": "2026-12-28T10:10:02.227377",
     "overseas": {
       "google_play": {
         "package_id": "com.game.tombbusters",
         "source": "Google Play",
         "url": "https://play.google.com/store/apps/details?id=com.game.tombbusters",
         "rating": 4.2,
-        "review_count": 1466,
+        "review_count": 1468,
         "description": "Hilarious Co-op Horror Extraction",
         "category": "FAMILY",
-        "crawled_at": "2026-12-25 10:16"
+        "crawled_at": "2026-12-28 10:10"
       },
       "google_play_reviews": [
         {
@@ -678,7 +678,7 @@
           "title": "okay VR horror games are no joke.",
           "video_id": "d7IZlnLTdww",
           "url": "https://www.youtube.com/watch?v=d7IZlnLTdww",
-          "views": "893,171 views",
+          "views": "895,888 views",
           "channel": "daukey",
           "published": "2y ago",
           "duration": "24:33"
@@ -687,7 +687,7 @@
           "title": "Tomb Busters - Nogla Won't Stay Away From Me!",
           "video_id": "EnuSSZ8nN4I",
           "url": "https://www.youtube.com/watch?v=EnuSSZ8nN4I",
-          "views": "522,190 views",
+          "views": "522,699 views",
           "channel": "VanossGaming",
           "published": "6mo ago",
           "duration": "27:18"
@@ -696,7 +696,7 @@
           "title": "Don't get caught! Steal the treasure from this dangerous place!【 Paranormal Squad 】",
           "video_id": "uf49EB_S4rc",
           "url": "https://www.youtube.com/watch?v=uf49EB_S4rc",
-          "views": "322,693 views",
+          "views": "324,055 views",
           "channel": "ちろぴの",
           "published": "5mo ago",
           "duration": "32:10"
@@ -705,25 +705,25 @@
           "title": "THIS MOBILE LETHAL-LIKE IS ACTUALLY HILARIOUS!!! | Tomb Busters (w/ Kyle & Squirrel)",
           "video_id": "O_JjLJQdGh0",
           "url": "https://www.youtube.com/watch?v=O_JjLJQdGh0",
-          "views": "439,988 views",
+          "views": "440,185 views",
           "channel": "CaRtOoNz",
-          "published": "5mo ago",
+          "published": "6mo ago",
           "duration": "1:26:18"
         },
         {
           "title": "Tomb Busters | Launch Gameplay Trailer",
           "video_id": "SozbL_ez72Y",
           "url": "https://www.youtube.com/watch?v=SozbL_ez72Y",
-          "views": "429,136 views",
+          "views": "429,192 views",
           "channel": "Tomb Busters",
-          "published": "6mo ago",
+          "published": "7mo ago",
           "duration": "0:56"
         },
         {
           "title": "Three Idiots VS Funniest New Horror Game",
           "video_id": "m6ENmCcWhBc",
           "url": "https://www.youtube.com/watch?v=m6ENmCcWhBc",
-          "views": "200,173 views",
+          "views": "200,640 views",
           "channel": "SeeReax",
           "published": "6mo ago",
           "duration": "43:39"
@@ -732,7 +732,7 @@
           "title": "Goofy Gang Explores SCARY TOMBS... (Tomb Busters)",
           "video_id": "l9WdUDC67bY",
           "url": "https://www.youtube.com/watch?v=l9WdUDC67bY",
-          "views": "200,721 views",
+          "views": "201,249 views",
           "channel": "Goofy Gang",
           "published": "6mo ago",
           "duration": "20:27"
@@ -741,7 +741,7 @@
           "title": "We Explored Cursed Tombs!",
           "video_id": "vJXmp4iKiD0",
           "url": "https://www.youtube.com/watch?v=vJXmp4iKiD0",
-          "views": "159,795 views",
+          "views": "160,331 views",
           "channel": "daukeytoo",
           "published": "6mo ago",
           "duration": "26:47"
@@ -750,7 +750,7 @@
           "title": "MARCEL KNOWS HIS FRIENDS TOO WELL!",
           "video_id": "QPOYv5LH884",
           "url": "https://www.youtube.com/watch?v=QPOYv5LH884",
-          "views": "226,833 views",
+          "views": "226,860 views",
           "channel": "Terroriser",
           "published": "6mo ago",
           "duration": "23:43"
@@ -759,7 +759,7 @@
           "title": "Three Idiots vs Monster Game",
           "video_id": "aLCnmer5Kcs",
           "url": "https://www.youtube.com/watch?v=aLCnmer5Kcs",
-          "views": "123,074 views",
+          "views": "123,213 views",
           "channel": "Rhymestyle",
           "published": "6mo ago",
           "duration": "24:34"
@@ -777,7 +777,7 @@
         "us": {
           "name": "美国",
           "rating": 4.57,
-          "rating_count": 1119,
+          "rating_count": 1128,
           "current_version": "1.34.29",
           "price": "Free",
           "genre": "Games"
@@ -785,7 +785,7 @@
         "jp": {
           "name": "日本",
           "rating": 4.44,
-          "rating_count": 3324,
+          "rating_count": 3331,
           "current_version": "1.34.29",
           "price": "無料",
           "genre": "Games"
@@ -793,7 +793,7 @@
         "kr": {
           "name": "韩国",
           "rating": 3.9,
-          "rating_count": 305,
+          "rating_count": 306,
           "current_version": "1.34.29",
           "price": "무료",
           "genre": "Games"
@@ -856,8 +856,8 @@
           "rating_count": 0
         }
       },
-      "crawled_at": "2026-12-25T10:17:39.053822",
-      "crawled_date": "2026-12-25"
+      "crawled_at": "2026-12-28T10:11:48.590033",
+      "crawled_date": "2026-12-28"
     }
   }
 }
