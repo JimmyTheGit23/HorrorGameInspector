@@ -137,7 +137,7 @@
     "taptap": {
       "app_id": 714123,
       "source": "taptap_webpage",
-      "fans_count": 13663197,
+      "fans_count": 13663255,
       "review_count": 48788,
       "score": "7.3",
       "description": "超自然行动组是一款搜打撤游戏，在 TapTap 查看游戏简介、版本资讯、玩家真实评分与社区评价，一个人玩是恐怖游戏，两个人玩是冒险游戏，三个人玩是寻宝游戏，...",
@@ -325,21 +325,21 @@
           "source_en": "TapTap Forum"
         },
         {
+          "title": "d四队固排。平时主要拿小小打飞 铲币号kd2.6\n吃手感 直加",
+          "source": "TapTap论坛",
+          "url": "https://www.taptap.cn/app/714123/topic",
+          "link_status": "unknown",
+          "sentiment": "neutral",
+          "title_en": "d The four teams are arranged in a fixed line. Usually I mainly use Xiaoxiao to fly away. The shovel coin number is kd2.6.\nEat and feel, add directly",
+          "source_en": "TapTap Forum"
+        },
+        {
           "title": "#超自然行动组 #超自然行动组赛季主题\n#超自然行动组投稿",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
           "title_en": "#paranormalactionteam #paranormalactionteamseason theme\n#paranormalactiongroupsubmission",
-          "source_en": "TapTap Forum"
-        },
-        {
-          "title": "今日的口令是：福寿安康 万事顺遂 招财进宝",
-          "source": "TapTap论坛",
-          "url": "https://www.taptap.cn/app/714123/topic",
-          "link_status": "unknown",
-          "sentiment": "neutral",
-          "title_en": "Today’s password is: happiness, longevity, health, everything goes well, wealth and treasures",
           "source_en": "TapTap Forum"
         },
         {
@@ -352,12 +352,12 @@
           "source_en": "TapTap Forum"
         },
         {
-          "title": "找ID五月五月 号主，看见的请联系我呀！",
+          "title": "滴好友，固玩兔子都可，我摸金四队都玩但技术一般（而且现在赖子太多多少打不了一点）希望能玩的长久\n1....",
           "source": "TapTap论坛",
           "url": "https://www.taptap.cn/app/714123/topic",
           "link_status": "unknown",
           "sentiment": "neutral",
-          "title_en": "Look for the owner with the ID of May and May. If you see it, please contact me!",
+          "title_en": "Friends, you can play rabbits. I play on all four teams, but my skills are average (and there are too many bastards now so I can’t play at all). I hope I can play for a long time.\n1....",
           "source_en": "TapTap Forum"
         }
       ],
@@ -384,7 +384,7 @@
             "title": "《低血糖》",
             "bvid": "BV1Z3p46FEKG",
             "url": "https://www.bilibili.com/video/BV1Z3p46FEKG",
-            "play": 5099006,
+            "play": 5099011,
             "like": 1464,
             "danmaku": 3,
             "author": "蛋仔-是暖冬啊",
@@ -423,20 +423,20 @@
             "title": "超自然行动组怪物图鉴第六期「小熊猫」",
             "bvid": "BV1QCjiz2Evq",
             "url": "https://www.bilibili.com/video/BV1QCjiz2Evq",
-            "play": 3765995,
+            "play": 3765998,
             "like": 16969,
             "danmaku": 236,
             "author": "就是黄大毛",
             "duration": "1:45",
             "pic": "https://i0.hdslb.com/bfs/archive/4ba15ff6746b6b7de0b85e932c041f18828ca30b.jpg",
             "pubdate": "2025-05-30",
-            "title_en": "Supernatural Action Team Monster Manual Issue 6 \"Red Panda\""
+            "title_en": "Supernatural Action Group Monster Manual Issue 6 \"Red Panda\""
           },
           {
             "title": "本来想卖掉大鹅、看到眼神心软了",
             "bvid": "BV1Wv6bBWEmn",
             "url": "https://www.bilibili.com/video/BV1Wv6bBWEmn",
-            "play": 3523925,
+            "play": 3523928,
             "like": 115681,
             "danmaku": 1705,
             "author": "虎熊寺",
@@ -473,7 +473,7 @@
         "jp": {
           "name": "日本",
           "rating": 4.44,
-          "rating_count": 3331,
+          "rating_count": 3332,
           "current_version": "1.34.29",
           "price": "無料",
           "genre": "Games",
@@ -502,8 +502,8 @@
         }
       },
       "app_store_rating": 4.3,
-      "total_ratings": 4765,
-      "updated": "2026-12-29 09:19",
+      "total_ratings": 4766,
+      "updated": "2026-12-29 10:12",
       "name_en": "Tomb Busters"
     },
     "app_store_rankings": {
@@ -513,7 +513,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-29 09:18",
+        "updated": "2026-12-29 10:12",
         "name_en": "US"
       },
       "jp": {
@@ -522,7 +522,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-29 09:18",
+        "updated": "2026-12-29 10:12",
         "name_en": "Japan"
       },
       "kr": {
@@ -531,7 +531,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-29 09:19",
+        "updated": "2026-12-29 10:12",
         "name_en": "South Korea"
       },
       "tw": {
@@ -540,7 +540,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-29 09:19",
+        "updated": "2026-12-29 10:12",
         "name_en": "Taiwan, China"
       },
       "hk": {
@@ -549,7 +549,7 @@
         "free_games": null,
         "grossing_overall": null,
         "grossing_games": null,
-        "updated": "2026-12-29 09:19",
+        "updated": "2026-12-29 10:12",
         "name_en": "Hong Kong, China"
       }
     },
@@ -559,9 +559,9 @@
         "name_en": "China",
         "free_overall": null,
         "free_games": 43,
-        "grossing_overall": 80,
-        "grossing_games": 42,
-        "updated": "2026-12-29 09:19",
+        "grossing_overall": 83,
+        "grossing_games": 45,
+        "updated": "2026-12-29 10:12",
         "peak_grossing_games": 6,
         "peak_free_overall": null
       }
@@ -569,86 +569,25 @@
     "stock_price": {
       "code": "SZ002558",
       "name": "巨人网络",
-      "price": 18.43,
+      "price": 18.5,
       "prev_close": 18.61,
-      "change_pct": -0.97,
-      "change_amt": -0.18,
-      "updated": "2026-12-29 09:18",
+      "change_pct": -0.59,
+      "change_amt": -0.11,
+      "updated": "2026-12-29 10:12",
       "name_en": "Giant Network"
     },
-    "new_content_tracker": [
-      {
-        "id": "角色重做",
-        "name": "角色重做",
-        "status": "announced",
-        "first_seen": "2026-12-29",
-        "launch_date": null,
-        "tags": [
-          "角色重做"
-        ],
-        "announcements": [
-          {
-            "title": "阿念重做登场！",
-            "date": "2026-12-29",
-            "source": "官网",
-            "url": "https://www.chaoziran.com/news/538",
-            "title_en": "A Nian’s rework is here!",
-            "source_en": "Official Site",
-            "link_status": "valid"
-          }
-        ],
-        "player_reactions": {
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0
-        },
-        "name_en": "Character Rework",
-        "tags_en": [
-          "Character Rework"
-        ]
-      },
-      {
-        "id": "新怪物",
-        "name": "新怪物",
-        "status": "teased",
-        "first_seen": "2026-12-29",
-        "launch_date": null,
-        "tags": [
-          "新怪物"
-        ],
-        "announcements": [
-          {
-            "title": "新怪物【鸭子】实机展示，追上了命都给你哦",
-            "date": "2026-12-29",
-            "source": "官网",
-            "url": "https://www.chaoziran.com/news/535",
-            "title_en": "The new monster [Duck] is shown in action. If you catch up, you will be given life.",
-            "source_en": "Official Site",
-            "link_status": "valid"
-          }
-        ],
-        "player_reactions": {
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0
-        },
-        "name_en": "New Monster",
-        "tags_en": [
-          "New Monster"
-        ]
-      }
-    ],
-    "crawled_at": "2026-12-29T09:19:19.935901",
+    "new_content_tracker": [],
+    "crawled_at": "2026-12-29T10:12:54.264850",
     "overseas": {
       "google_play": {
         "package_id": "com.game.tombbusters",
         "source": "Google Play",
         "url": "https://play.google.com/store/apps/details?id=com.game.tombbusters",
         "rating": 4.2,
-        "review_count": 1468,
+        "review_count": 1471,
         "description": "Hilarious Co-op Horror Extraction",
         "category": "FAMILY",
-        "crawled_at": "2026-12-28 10:10"
+        "crawled_at": "2026-12-29 10:13"
       },
       "google_play_reviews": [
         {
@@ -678,7 +617,7 @@
           "title": "okay VR horror games are no joke.",
           "video_id": "d7IZlnLTdww",
           "url": "https://www.youtube.com/watch?v=d7IZlnLTdww",
-          "views": "895,888 views",
+          "views": "897,076 views",
           "channel": "daukey",
           "published": "2y ago",
           "duration": "24:33"
@@ -687,7 +626,7 @@
           "title": "Tomb Busters - Nogla Won't Stay Away From Me!",
           "video_id": "EnuSSZ8nN4I",
           "url": "https://www.youtube.com/watch?v=EnuSSZ8nN4I",
-          "views": "522,699 views",
+          "views": "522,900 views",
           "channel": "VanossGaming",
           "published": "6mo ago",
           "duration": "27:18"
@@ -696,7 +635,7 @@
           "title": "Don't get caught! Steal the treasure from this dangerous place!【 Paranormal Squad 】",
           "video_id": "uf49EB_S4rc",
           "url": "https://www.youtube.com/watch?v=uf49EB_S4rc",
-          "views": "324,055 views",
+          "views": "324,521 views",
           "channel": "ちろぴの",
           "published": "5mo ago",
           "duration": "32:10"
@@ -705,7 +644,7 @@
           "title": "THIS MOBILE LETHAL-LIKE IS ACTUALLY HILARIOUS!!! | Tomb Busters (w/ Kyle & Squirrel)",
           "video_id": "O_JjLJQdGh0",
           "url": "https://www.youtube.com/watch?v=O_JjLJQdGh0",
-          "views": "440,185 views",
+          "views": "440,222 views",
           "channel": "CaRtOoNz",
           "published": "6mo ago",
           "duration": "1:26:18"
@@ -714,7 +653,7 @@
           "title": "Tomb Busters | Launch Gameplay Trailer",
           "video_id": "SozbL_ez72Y",
           "url": "https://www.youtube.com/watch?v=SozbL_ez72Y",
-          "views": "429,192 views",
+          "views": "429,212 views",
           "channel": "Tomb Busters",
           "published": "7mo ago",
           "duration": "0:56"
@@ -723,7 +662,7 @@
           "title": "Three Idiots VS Funniest New Horror Game",
           "video_id": "m6ENmCcWhBc",
           "url": "https://www.youtube.com/watch?v=m6ENmCcWhBc",
-          "views": "200,640 views",
+          "views": "200,777 views",
           "channel": "SeeReax",
           "published": "6mo ago",
           "duration": "43:39"
@@ -732,7 +671,7 @@
           "title": "Goofy Gang Explores SCARY TOMBS... (Tomb Busters)",
           "video_id": "l9WdUDC67bY",
           "url": "https://www.youtube.com/watch?v=l9WdUDC67bY",
-          "views": "201,249 views",
+          "views": "201,456 views",
           "channel": "Goofy Gang",
           "published": "6mo ago",
           "duration": "20:27"
@@ -741,7 +680,7 @@
           "title": "We Explored Cursed Tombs!",
           "video_id": "vJXmp4iKiD0",
           "url": "https://www.youtube.com/watch?v=vJXmp4iKiD0",
-          "views": "160,331 views",
+          "views": "160,590 views",
           "channel": "daukeytoo",
           "published": "6mo ago",
           "duration": "26:47"
@@ -750,7 +689,7 @@
           "title": "MARCEL KNOWS HIS FRIENDS TOO WELL!",
           "video_id": "QPOYv5LH884",
           "url": "https://www.youtube.com/watch?v=QPOYv5LH884",
-          "views": "226,860 views",
+          "views": "226,874 views",
           "channel": "Terroriser",
           "published": "6mo ago",
           "duration": "23:43"
@@ -759,7 +698,7 @@
           "title": "Three Idiots vs Monster Game",
           "video_id": "aLCnmer5Kcs",
           "url": "https://www.youtube.com/watch?v=aLCnmer5Kcs",
-          "views": "123,213 views",
+          "views": "123,248 views",
           "channel": "Rhymestyle",
           "published": "6mo ago",
           "duration": "24:34"
@@ -777,7 +716,7 @@
         "us": {
           "name": "美国",
           "rating": 4.57,
-          "rating_count": 1128,
+          "rating_count": 1132,
           "current_version": "1.34.29",
           "price": "Free",
           "genre": "Games"
@@ -785,7 +724,7 @@
         "jp": {
           "name": "日本",
           "rating": 4.44,
-          "rating_count": 3331,
+          "rating_count": 3332,
           "current_version": "1.34.29",
           "price": "無料",
           "genre": "Games"
@@ -856,8 +795,8 @@
           "rating_count": 0
         }
       },
-      "crawled_at": "2026-12-28T10:11:48.590033",
-      "crawled_date": "2026-12-28"
+      "crawled_at": "2026-12-29T10:14:38.417698",
+      "crawled_date": "2026-12-29"
     }
   }
 }
